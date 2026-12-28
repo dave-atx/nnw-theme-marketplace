@@ -26,7 +26,6 @@ tag = "v1.0.1"
 [[theme]]
 id = "net.stuartbreckenridge.themes.financial-broadsheet"
 source = "stuartbreckenridge/NNWThemesFinancialBroadsheet"
-name = "Financial Broadsheet"
 description = "A newspaper-style theme with a financial focus."
 screenshot = "https://stuartbreckenridge.net/_astro/FinBroadSheet-Dark.D5k0JN0e_QgDT9.webp"
 

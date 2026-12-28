@@ -53,7 +53,6 @@ asset = "system-ui.nnwtheme.zip"
 [[theme]]
 id = "com.jaysitter.themes.serifgazette"
 source = "jsit/serif-gazette"
-name = "Serif Gazette"
 description = "A newspaper-inspired serif theme for NetNewsWire."
 screenshot = "https://paiji.github.io/NetNewsWire-themes-collection/images/themes/serif-gazette/mac-white.png"
 
@@ -66,7 +65,6 @@ asset = "serif-gazette.nnwtheme.zip"
 [[theme]]
 id = "uk.co.dx13.nnwthemes.allmine"
 source = "mikerhodes/nnw-allmine"
-name = "All Mine"
 description = "A personal take on the default theme with humanist fonts and a favorite code face."
 screenshot = "https://raw.githubusercontent.com/mikerhodes/nnw-allmine/main/images/screenshot.png"
 
