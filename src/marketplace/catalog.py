@@ -39,6 +39,11 @@ REQUIRED_PLIST_FIELDS = {
     "Version": int,
 }
 MAX_ASSET_BYTES = 25 * 1024 * 1024
+# ArticleThemeDownloader.maximumThemeSize in NetNewsWire 7.1.4 and later. A larger
+# theme can't be installed from a link, so it isn't listed. MAX_ASSET_BYTES stays
+# higher so that such a release still counts toward a theme's lifetime downloads.
+MAX_INSTALL_BYTES = 10_000_000
+TOO_LARGE_TO_INSTALL = "is larger than 10 MB, the most NetNewsWire will download"
 MAX_UNCOMPRESSED_BYTES = 50 * 1024 * 1024
 RETRY_STATUSES = frozenset({500, 502, 503, 504})
 REQUEST_ATTEMPTS = 3
@@ -507,10 +512,13 @@ def index_curated_item(
         released_at = commit["commit"]["committer"]["date"]
         release_notes = None
 
+    content = github.bytes(asset_url)
+    if len(content) > MAX_INSTALL_BYTES:
+        return [], [f"{asset_name}: {TOO_LARGE_TO_INSTALL}"]
     metadata = next(
         (
             metadata
-            for metadata in themes_in_asset(github.bytes(asset_url), asset_name)
+            for metadata in themes_in_asset(content, asset_name)
             if metadata["ThemeIdentifier"] == entry.id
         ),
         None,
@@ -609,16 +617,22 @@ def index_repository(
     themes: list[Theme] = []
     metadata_by_asset_id: dict[int, list[dict[str, Any]]] = {}
     for asset in assets:
+        metadata_by_asset_id[asset["id"]] = []
         try:
-            metadata_by_asset_id[asset["id"]] = themes_in_asset(
-                github.bytes(asset["browser_download_url"]), asset["name"]
-            )
+            content = github.bytes(asset["browser_download_url"])
+            metadata_items = themes_in_asset(content, asset["name"])
         except CatalogError as error:
             errors.append(f"{asset['name']}: {error}")
-            metadata_by_asset_id[asset["id"]] = []
+            continue
         asset_themes[str(asset["id"])] = [
-            metadata["ThemeIdentifier"] for metadata in metadata_by_asset_id[asset["id"]]
+            metadata["ThemeIdentifier"] for metadata in metadata_items
         ]
+        if not metadata_items:
+            errors.append(f"{asset['name']}: no valid .nnwtheme package found")
+        elif len(content) > MAX_INSTALL_BYTES:
+            errors.append(f"{asset['name']}: {TOO_LARGE_TO_INSTALL}")
+        else:
+            metadata_by_asset_id[asset["id"]] = metadata_items
 
     releases = github.json(f"/repos/{full_name}/releases?per_page=100")
     downloads_by_theme: dict[str, int] = {}
@@ -654,8 +668,7 @@ def index_repository(
     repository_screenshot = _screenshot(github, repository) if listed - screenshots.keys() else None
 
     for asset in assets:
-        metadata_items = metadata_by_asset_id[asset["id"]]
-        for metadata in metadata_items:
+        for metadata in metadata_by_asset_id[asset["id"]]:
             identifier = metadata["ThemeIdentifier"]
             themes.append(
                 _theme_record(
@@ -672,8 +685,6 @@ def index_repository(
                     display=entries.get(identifier),
                 )
             )
-        if not metadata_items:
-            errors.append(f"{asset['name']}: no valid .nnwtheme package found")
     return themes, errors
 
 
@@ -825,6 +836,7 @@ def apply_download_history(
         snapshots.append(
             {
                 "captured_at": now.isoformat(),
+                "themes": len(themes),
                 "downloads": {
                     theme.id: theme.downloads for theme in themes if theme.downloads is not None
                 },
@@ -845,8 +857,8 @@ def build_catalog(
     *,
     allow_shrink: bool = False,
 ) -> dict[str, Any]:
-    previous_count = _published_theme_count(output)
     cache = load_cache(history)
+    previous_count = _published_theme_count(output, cache)
     asset_themes = cache["assets"]
 
     github = GitHub(_github_token())
@@ -905,14 +917,36 @@ def build_catalog(
     return payload
 
 
-def _published_theme_count(output: Path) -> int:
-    """Count the themes in the catalog this run would replace."""
+def _published_theme_count(output: Path, cache: dict[str, Any]) -> int:
+    """Count the themes in the catalog last known to be published.
+
+    CI starts from the committed catalog, which can be months behind the site, so
+    a newer daily snapshot takes precedence. A committed catalog newer than every
+    snapshot wins, which makes committing a refresh the way to accept a real drop.
+    """
     try:
-        published = json.loads(output.read_text())
+        committed = json.loads(output.read_text())
     except OSError, ValueError:
-        return 0
-    themes = published.get("themes") if isinstance(published, dict) else None
-    return len(themes) if isinstance(themes, list) else 0
+        committed = None
+    if not isinstance(committed, dict):
+        committed = {}
+    themes = committed.get("themes")
+    count = len(themes) if isinstance(themes, list) else 0
+
+    counted = [
+        snapshot
+        for snapshot in cache["snapshots"]
+        if "captured_at" in snapshot and isinstance(snapshot.get("themes"), int)
+    ]
+    latest = max(counted, key=_captured_at, default=None)
+    if latest is None:
+        return count
+    generated_at = committed.get("generated_at")
+    if isinstance(generated_at, str) and datetime.fromisoformat(generated_at) > _captured_at(
+        latest
+    ):
+        return count
+    return latest["themes"]
 
 
 def _report(label: str, found: list[Theme], errors: list[str]) -> None:

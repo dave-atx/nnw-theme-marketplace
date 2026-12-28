@@ -61,6 +61,10 @@ Both paths use the same archive validator. The validator limits compressed and
 expanded sizes, rejects path traversal and symbolic links, requires exact
 case-sensitive filenames, and validates required plist values and types.
 
+A package over 10,000,000 bytes is valid but not listed, because NetNewsWire
+7.1.4 and later refuse to download it. Its release still counts toward the
+theme's lifetime downloads.
+
 ## Presentation data
 
 Theme package metadata is authoritative for the theme identifier, name,
@@ -148,9 +152,15 @@ which the per-candidate loops record as a diagnostic and print to the build log.
 Two conditions are fatal instead. Exhausted GitHub API quota raises
 `CatalogAborted`, because continuing would turn every remaining repository into
 a spurious "no themes" result. And the generator refuses to write a catalog
-holding less than 75% of the themes the committed one lists, so a partial
-outage cannot replace a complete site with an empty one. `--allow-shrink`
-overrides that guard when listings really did go away.
+holding less than 75% of the themes last published, so a partial outage cannot
+replace a complete site with an empty one.
+
+Each daily snapshot in the history file records how many themes were published.
+The guard measures against the newest snapshot or the committed catalog,
+whichever is more recent, because CI always starts from the committed catalog and
+that can be months old. When listings really did go away, build locally with
+`--allow-shrink` and commit `data/themes.json`: it is then the newer of the two, so
+scheduled builds accept the lower count.
 
 Transient HTTP failures and connection errors are retried with backoff before
 they become a `CatalogError`.

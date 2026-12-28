@@ -17,6 +17,7 @@ from unittest import mock
 from marketplace.catalog import (
     MAX_RELEASE_NOTES_CHARS,
     MAX_UNCOMPRESSED_BYTES,
+    TOO_LARGE_TO_INSTALL,
     CatalogAborted,
     CatalogError,
     CatalogNotFound,
@@ -386,12 +387,86 @@ class CacheTests(unittest.TestCase):
         self.assertEqual(cache["assets"], {"1": []})
 
 
+class InstallSizeTests(unittest.TestCase):
+    """NetNewsWire refuses large downloads, so an Install button for one can't work."""
+
+    LATEST = "https://github.com/example/reader/v2.zip"
+
+    def setUp(self) -> None:
+        self.releases = [
+            release("v2", "2026-09-02T00:00:00Z", None, 2),
+            release("v1", "2026-09-01T00:00:00Z", None, 1),
+        ]
+        self.limit = len(theme_archive())
+        self.large = theme_archive(**{"LICENSE": "x"})
+        patcher = mock.patch("marketplace.catalog.MAX_INSTALL_BYTES", self.limit)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_lists_a_package_exactly_at_the_limit(self) -> None:
+        themes, errors = index_repository(HistoryGitHub(self.releases, {}), REPOSITORY, {})
+        self.assertEqual(([theme.id for theme in themes], errors), (["org.example.Reader"], []))
+
+    def test_skips_a_package_netnewswire_would_refuse(self) -> None:
+        github = HistoryGitHub(self.releases, {self.LATEST: self.large})
+        themes, errors = index_repository(github, REPOSITORY, {})
+        self.assertEqual(themes, [])
+        self.assertEqual(errors, [f"Reader.nnwtheme.zip: {TOO_LARGE_TO_INSTALL}"])
+
+    def test_skipped_release_still_counts_once_a_smaller_one_ships(self) -> None:
+        archives = {self.LATEST: self.large}
+        asset_themes: dict[str, list[str]] = {}
+        index_repository(HistoryGitHub(self.releases, archives), REPOSITORY, asset_themes)
+        fixed = [release("v3", "2026-09-03T00:00:00Z", None, 3), *self.releases]
+        themes, errors = index_repository(HistoryGitHub(fixed, archives), REPOSITORY, asset_themes)
+        self.assertEqual(errors, [])
+        self.assertEqual([(theme.release, theme.downloads) for theme in themes], [("v3", 3)])
+
+    def test_skips_a_curated_package_netnewswire_would_refuse(self) -> None:
+        item = GalleryTheme(
+            id="org.example.Reader",
+            source="example/reader",
+            package=Package(tag="v2", asset="Reader.nnwtheme.zip"),
+        )
+        github = HistoryGitHub(self.releases, {self.LATEST: self.large})
+        self.assertEqual(
+            index_curated_item(github, item),
+            ([], [f"Reader.nnwtheme.zip: {TOO_LARGE_TO_INSTALL}"]),
+        )
+
+    def test_unusable_package_is_reported_once_and_not_cached(self) -> None:
+        """A download that fails today must stay retryable on the next build."""
+        asset_themes: dict[str, list[str]] = {}
+        github = HistoryGitHub(self.releases, {self.LATEST: b"not a zip"})
+        themes, errors = index_repository(github, REPOSITORY, asset_themes)
+        self.assertEqual(themes, [])
+        self.assertEqual(len(errors), 1)
+        self.assertIn("invalid theme archive", errors[0])
+        self.assertNotIn("2", asset_themes)
+
+
 class ShrinkGuardTests(unittest.TestCase):
     """A partial outage must not replace a complete catalog with an empty one."""
 
-    def build(self, directory: str, published: int, **kwargs: Any) -> dict[str, Any]:
+    def build(
+        self,
+        directory: str,
+        published: int,
+        *,
+        generated_at: str = "2026-09-01T00:00:00+00:00",
+        snapshots: tuple[dict[str, Any], ...] = (),
+        **kwargs: Any,
+    ) -> dict[str, Any]:
         output = Path(directory) / "themes.json"
-        output.write_text(json.dumps({"themes": [{"id": str(n)} for n in range(published)]}))
+        output.write_text(
+            json.dumps(
+                {
+                    "generated_at": generated_at,
+                    "themes": [{"id": str(n)} for n in range(published)],
+                }
+            )
+        )
+        (Path(directory) / "cache.json").write_text(json.dumps({"snapshots": snapshots}))
         with (
             mock.patch("marketplace.catalog._github_token", return_value=None),
             mock.patch("marketplace.catalog.discover_repositories", return_value=[]),
@@ -420,6 +495,35 @@ class ShrinkGuardTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             payload = self.build(directory, published=0)
         self.assertEqual(payload["themes"], [])
+
+    def test_measures_against_a_snapshot_newer_than_the_committed_catalog(self) -> None:
+        snapshots = (
+            {"captured_at": "2026-12-01T00:00:00+00:00", "themes": 38},
+            {"captured_at": "2026-12-02T00:00:00+00:00", "themes": 40},
+        )
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            self.assertRaisesRegex(CatalogAborted, "0 themes after 40"),
+        ):
+            self.build(directory, published=0, snapshots=snapshots)
+
+    def test_committing_a_newer_catalog_accepts_a_real_drop(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            payload = self.build(
+                directory,
+                published=0,
+                generated_at="2026-12-03T00:00:00+00:00",
+                snapshots=({"captured_at": "2026-12-02T00:00:00+00:00", "themes": 40},),
+            )
+        self.assertEqual(payload["themes"], [])
+
+    def test_ignores_snapshots_from_before_counts_were_recorded(self) -> None:
+        snapshots = ({"captured_at": "2026-12-02T00:00:00+00:00", "downloads": {}},)
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            self.assertRaisesRegex(CatalogAborted, "0 themes after 17"),
+        ):
+            self.build(directory, published=17, snapshots=snapshots)
 
 
 def sample_theme(downloads: int | None, identifier: str = "org.example.Reader") -> Theme:
@@ -462,6 +566,7 @@ class DownloadHistoryTests(unittest.TestCase):
         apply_download_history([self.theme(120)], cache, datetime(2026, 1, 1, 23, tzinfo=UTC))
         self.assertEqual(len(cache["snapshots"]), 1)
         self.assertEqual(cache["snapshots"][0]["downloads"]["org.example.Reader"], 100)
+        self.assertEqual(cache["snapshots"][0]["themes"], 1)
 
     def test_clamps_negative_deltas(self) -> None:
         """A deleted release can lower a lifetime total; never report a negative trend."""

@@ -74,8 +74,9 @@ anonymous API limit. When GitHub CLI is installed and authenticated, the
 indexer uses its token automatically.
 
 `build-catalog` refuses to overwrite the catalog when far fewer themes qualify
-than the committed one lists, so a GitHub outage cannot publish a nearly empty
-site. Pass `--allow-shrink` when listings genuinely went away.
+than were last published, so a GitHub outage cannot publish a nearly empty
+site. When listings genuinely went away, run it with `--allow-shrink` and commit
+`data/themes.json`; scheduled builds then measure against that count.
 
 ## Download trends
 

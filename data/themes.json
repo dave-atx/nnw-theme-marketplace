@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-28T06:46:04.489114+00:00",
+  "generated_at": "2026-12-28T19:17:21.394681+00:00",
   "themes": [
     {
       "id": "uk.co.dx13.nnwthemes.allmine",
@@ -15,8 +15,8 @@
       "released_at": "2024-05-19T18:21:42Z",
       "asset_name": "nnw-allmine-main.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.2.0/nnw-allmine-main.zip",
-      "downloads": 617,
-      "downloads_last_7_days": 138,
+      "downloads": 1108,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.2.0%2Fnnw-allmine-main.zip",
       "screenshot_url": "https://raw.githubusercontent.com/mikerhodes/nnw-allmine/main/images/screenshot.png",
       "release_notes": null,
@@ -31,17 +31,24 @@
       "repository": "ncFoCo/atlantic-breeze",
       "repository_url": "https://github.com/ncFoCo/atlantic-breeze",
       "description": "A NetNewsWire theme inspired by The Atlantic.",
-      "stars": 1,
-      "release": "v8",
-      "released_at": "2026-09-27T17:56:57Z",
+      "stars": 5,
+      "release": "v9",
+      "released_at": "2026-09-30T14:59:42Z",
       "asset_name": "Atlantic.Breeze.nnwtheme.zip",
-      "asset_url": "https://github.com/ncFoCo/atlantic-breeze/releases/download/v8/Atlantic.Breeze.nnwtheme.zip",
-      "downloads": 96,
+      "asset_url": "https://github.com/ncFoCo/atlantic-breeze/releases/download/v9/Atlantic.Breeze.nnwtheme.zip",
+      "downloads": 820,
       "downloads_last_7_days": null,
-      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FncFoCo%2Fatlantic-breeze%2Freleases%2Fdownload%2Fv8%2FAtlantic.Breeze.nnwtheme.zip",
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FncFoCo%2Fatlantic-breeze%2Freleases%2Fdownload%2Fv9%2FAtlantic.Breeze.nnwtheme.zip",
       "screenshot_url": "https://raw.githubusercontent.com/ncFoCo/atlantic-breeze/main/screenshots/theme-preview.png",
-      "release_notes": "## What's Changed\n* Style adjustments by @ncFoCo in https://github.com/ncFoCo/atlantic-breeze/pull/8\n\n\n**Full Changelog**: https://github.com/ncFoCo/atlantic-breeze/compare/v7...v8",
+      "release_notes": "## What's Changed\n* Removed the HTML comments that caused issues rendering articles by @ncFoCo in https://github.com/ncFoCo/atlantic-breeze/pull/9  \n\n\n**Full Changelog**: https://github.com/ncFoCo/atlantic-breeze/compare/v8...v9",
       "release_history": [
+        {
+          "release": "v8",
+          "released_at": "2026-09-27T17:56:57Z",
+          "asset_name": "Atlantic.Breeze.nnwtheme.zip",
+          "asset_url": "https://github.com/ncFoCo/atlantic-breeze/releases/download/v8/Atlantic.Breeze.nnwtheme.zip",
+          "release_notes": "## What's Changed\n* Style adjustments by @ncFoCo in https://github.com/ncFoCo/atlantic-breeze/pull/8\n\n\n**Full Changelog**: https://github.com/ncFoCo/atlantic-breeze/compare/v7...v8"
+        },
         {
           "release": "v7",
           "released_at": "2026-09-26T19:55:35Z",
@@ -73,18 +80,53 @@
       "author_github_url": "https://github.com/raisulchowdhury",
       "repository": "raisulchowdhury/calm-nnwtheme",
       "repository_url": "https://github.com/raisulchowdhury/calm-nnwtheme",
-      "description": "Navigate long articles without distraction with an adaptive, scrubbable NetNewsWire reading map.",
-      "stars": 3,
-      "release": "v1.4.1",
-      "released_at": "2026-08-23T16:08:53Z",
+      "description": "Calm is a free, open-source NetNewsWire theme for long reads. On wider Mac and iPad layouts, its interactive reading map lets you jump between sections.",
+      "stars": 9,
+      "release": "v1.5.1",
+      "released_at": "2026-11-29T16:54:00Z",
       "asset_name": "Calm.nnwtheme.zip",
-      "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.4.1/Calm.nnwtheme.zip",
-      "downloads": 912,
-      "downloads_last_7_days": 853,
-      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fraisulchowdhury%2Fcalm-nnwtheme%2Freleases%2Fdownload%2Fv1.4.1%2FCalm.nnwtheme.zip",
+      "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.5.1/Calm.nnwtheme.zip",
+      "downloads": 4844,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fraisulchowdhury%2Fcalm-nnwtheme%2Freleases%2Fdownload%2Fv1.5.1%2FCalm.nnwtheme.zip",
       "screenshot_url": "https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/social-preview.jpg",
-      "release_notes": "# Calm 1.4.1\n\nCalm 1.4.1 is a fundamentals release. It fixes compact iPhone typography,\npreserves authored image colors, and makes the reading map more selective,\nefficient, and accessible without adding reader chrome.\n\n## Reading fixes\n\n- Corrected the compact cascade so the one-point type bump and `1.48` line\n  height take effect without flattening NetNewsWire text-size preferences.\n- Removed light-mode `mix-blend-mode: multiply` from article images and SVGs.\n\n## Reading map\n\n- Hides the map for articles shorter than two viewport heights while continuing\n  to watch for images or other late content that makes the article long enough.\n- Hardens the existing structured-map selection around a coherent heading\n  hierarchy, filters duplicate and common utility headings, and caps the result\n  at eight body destinations.\n- Throttles scroll work to animation frames and caches heading offsets until a\n  real layout change occurs.\n- Refreshes geometry after resize, embedded-media load, or observed content\n  growth.\n- Applies `aria-current=\"location\"` to the active marker.\n- Cancels queued work and removes observers and listeners during compact Split\n  View teardown, then reconstructs cleanly when space returns.\n\nMarkers remain evenly spaced in 1.4.1. Proportional placement should only ship\nafter observation with real readers shows that it improves orientation.\n\n## Validation\n\nThe release adds WebKit coverage for compact typography, light-mode images,\nshort and long articles, mixed heading hierarchies, image/video/audio fixtures,\nmedia-driven reflow, Split View reconstruction, and active-marker\naccessibility. A canonical Chromium screenshot covers visual comparisons.",
+      "release_notes": "# Calm 1.5.1\n\nCalm 1.5.1 fixes five things found by testing 1.5.0 in NetNewsWire, and\nbrings back italic quotes.\n\n## New in 1.5.1\n\n**Small floated pictures keep their size.** A newsletter that floats a\nsmall drawing beside its text, as Prof G does, showed it stretched across\nthe column and blurred on iPhone and iPad, and at half the column on a\nnarrow Mac pane. It now stays at its own size beside the text.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.1-float-small-picture.jpg\" width=\"720\" alt=\"A small drawing a newsletter floats beside its text, on iPhone: before, stretched across the column and blurred; after, at its own size\">\n\n**More pictures open larger on the Mac.** A picture the publisher sends in\nseveral sizes, like Six Colors' screenshots, didn't open in the viewer.\nIt now opens, at the largest size the feed offers.\n\n**Quiet line numbers in Jekyll code.** Line numbers from Jekyll's Rouge\nwere as bright as the code. They're muted now, on every device.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.1-code-line-numbers-muted.jpg\" width=\"720\" alt=\"Jekyll line numbers in dark mode: before, as bright as the code; after, in the muted colour\">\n\n**Ghost's alternate quote is a pull quote.** It now sits between two thin\nrules like other pull quotes, instead of looking like a block quote.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.1-ghost-quote-alt.jpg\" width=\"720\" alt=\"Ghost's alternate quote style on iPhone: before, a plain quote with a side rule; after, a pull-quote between two hairlines\">\n\n**One-line code stays readable in a narrow pane.** On the Mac, the language\nand Copy button on a one-line command covered its last words when the\narticle pane was narrow. They now sit after the line.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.1-code-one-line-narrow.jpg\" width=\"720\" alt=\"A one-line R command in a narrow Mac pane, scrolled to its end, on hover: before, the language and Copy cap covered the last words; after, the cap sits after the line, so the end scrolls into view uncovered\">\n\n### Reading\n\n- Block quotes are italic again. They keep 1.5.0's full text colour, so\n  long quotes stay easy to read, and a writer's own italics inside a quote\n  turn upright so they still stand out.\n- On iPhone and iPad, a footnote number takes a tap a little above and\n  below it, so it's easier to hit. It looks the same, and a link next to it\n  keeps its own tap.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.1-quote-italic.jpg\" width=\"720\" alt=\"A long quoted passage on Daring Fireball, on iPhone: before (1.5.0), upright; after, italic again, still in the full text colour and set off by its rule, with the writer's own italics turned upright\">\n\n## Everything new in 1.5\n\nCalm 1.5 is its biggest update. It fixes what publishers put in their\nfeeds that came out wrong in a reader: sign-up forms, podcast file names,\nphoto galleries, link cards, X posts in dark mode and footnotes. Calm now\nhandles what WordPress, Ghost, Substack, Medium, Jekyll and other platforms\nsend, so an article reads the same whatever published it.\n\nMost changes have a before and after image in\n[assets/releases](https://github.com/raisulchowdhury/calm-nnwtheme/tree/main/assets/releases).\n\n### Highlights\n\n**Sign-up forms become one quiet button.** An email sign-up form can't send\nfrom a feed reader, so Calm replaces it with one button to the publisher's\nsign-up page. Links a publisher styled as buttons show as the same soft pill.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-signup-form-pill.jpg\" width=\"720\" alt=\"Sign-up forms on iPhone before and after Calm 1.5: before, email fields and buttons that can't work in a reader; after, one quiet button to the sign-up page\">\n\n**No file names under podcasts.** Under a podcast player, Calm drops the\nfile name or size in bytes the feed sends, and shows the episode's length\nwhen the feed gives it.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-podcast-caption-file-name.jpg\" width=\"720\" alt=\"A podcast episode before and after Calm 1.5: before, a hashed .mp3 file name under the player; after, the file name is gone; this feed gives no length, so there is no caption\">\n\n**Photo galleries stay in a row.** A Ghost gallery shows its photos side by\nside at one height, instead of each one stacked full width.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-gallery-row.jpg\" width=\"720\" alt=\"A Ghost photo gallery before and after Calm 1.5: before, each photo stacked full width; after, one row at a single height\">\n\n**Link cards are one quiet card.** A linked post from Substack, Ghost or\nWordPress shows as one card instead of loose text and counts.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-link-card.jpg\" width=\"720\" alt=\"A link card before and after Calm 1.5: before, loose text and a comment count; after, one quiet card\">\n\n**X posts follow dark mode.** When X's own script draws a post, it is dark\non a dark page, and the page shows outside the rounded corners of X and\nBluesky posts, where white tips used to show.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-x-embed-dark.jpg\" width=\"720\" alt=\"An X post in dark mode before and after Calm 1.5: before, a white card on the dark page; after, a dark card\">\n\n**Footnotes open in the text.** A footnote is a plain small number. Tap it\nand the note opens under that line and moves the text below down. Tap the\nnumber again, or press Escape on a Mac, to close it. It works with footnotes\nfrom Substack, Ghost, WordPress, Jekyll, Hugo, Pandoc, GitHub Markdown and\nDaring Fireball, and with feeds read through FreshRSS. On Six Colors, tapping\na footnote used to leave the app.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-footnote-popover.jpg\" width=\"720\" alt=\"A Six Colors footnote on iPhone before and after Calm 1.5: before, tapping the number opened the web page; after, the tapped note opens in the text under its line\">\n\n### More changes\n\n- A cover picture that repeats at the top of a post shows once, even when\n  the two are different sizes of the same file.\n- Captions sent as plain text under a picture look like captions.\n- The \"appeared first on\" line WordPress adds, and Medium's \"originally\n  published\" line, are gone. Posts end on their last paragraph.\n- Posts with no title, from Mastodon, Bluesky or micro.blog, no longer leave\n  an empty line above the date.\n- A video with no size set stays in its box instead of covering the line\n  below it. In dark mode the box is black from the start, with no white\n  flash.\n- Ghost toggles read as a question and its answer, and callouts get a tint.\n\n### Code and pictures on the Mac\n\n- Hover over a code block for a quiet Copy button, with the block's language\n  beside it. On a one-line command they sit at the end of the line, clear of\n  the command.\n- Code with line numbers, from Jekyll, is one block with quiet\n  numbers. This one is on iPhone too.\n- Click a large picture to see it bigger. Escape or another click closes\n  it. (Space doesn't: NetNewsWire keeps that key for itself.)\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-code-language.jpg\" width=\"720\" alt=\"Code blocks on the Mac in Calm 1.5: hovering shows the language and a Copy button\">\n\n### Reading style\n\nThese weren't broken before. They read more clearly now.\n\n- Headings step down clearly: a larger second-level heading over a smaller\n  third-level one, so a section and a subsection don't look alike.\n- Block quotes are in the full text colour instead of grey, still italic\n  and set off by their rule.\n- Bold words in a quote or caption keep that block's colour.\n- At larger text sizes the gap between paragraphs grows with the text, on\n  the Mac and on iPhone and iPad. The default size looks the same as before.\n- In light mode, code blocks, buttons and thin rules are a quiet grey\n  instead of cream.\n- With Increase Contrast on, grey text and thin rules are darker in light\n  mode and lighter in dark mode.\n- Japanese, Chinese, Korean, Arabic and Hebrew articles get a serif and line\n  rules that fit the script.\n\n### Smaller changes\n\n- MacRumors' deal buttons sit together, and Instagram's empty rows are gone.\n- Pull quotes sit between two thin rules and asides sit in a tinted box.\n- Task lists get a checkbox in place of the bullet.\n- Math written with KaTeX no longer appears twice.\n- Mastodon's custom emoji stay in the sentence at text size instead of\n  dropping onto a line of their own.\n- Pictures set beside the text take at most half the column, and stack on\n  iPhone.\n- Blank gaps from stray line breaks are closed.\n\n## Known limits\n\n- In the Mac picture viewer, Space doesn't close the picture: NetNewsWire\n  keeps that key for itself. Escape or a click does.\n- Black line drawings on a see-through background can still vanish in dark\n  mode.\n- X posts embedded as a plain frame stay white in dark mode. Making them\n  dark needed a reload, and Calm doesn't change an article after it shows.\n- X posts embedded as a plain frame are cut to a video-shaped box. Growing\n  them to their real height would move the text after the article shows.\n- Hugo's and Pygments' line-numbered code keeps two boxes and gets no Copy\n  button. Select the code to copy it.\n\n## Updating\n\nOpen [raisul.xyz/calm](https://raisul.xyz/calm#get) on the device, tap\n**Install in NetNewsWire** and choose Overwrite. If you have Calm 1.4.4 or\n\n…",
       "release_history": [
+        {
+          "release": "v1.5.0",
+          "released_at": "2026-11-28T10:09:41Z",
+          "asset_name": "Calm.nnwtheme.zip",
+          "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.5.0/Calm.nnwtheme.zip",
+          "release_notes": "# Calm 1.5.0\n\nCalm 1.5 is its biggest update. It fixes what publishers put in their\nfeeds that came out wrong in a reader: sign-up forms, podcast file names,\nphoto galleries, link cards, X posts in dark mode and footnotes. Calm now\nhandles what WordPress, Ghost, Substack, Medium, Jekyll and other platforms\nsend, so an article reads the same whatever published it.\n\nMost changes have a before and after image in\n[assets/releases](https://github.com/raisulchowdhury/calm-nnwtheme/tree/main/assets/releases).\n\n## Highlights\n\n**Sign-up forms become one quiet button.** An email sign-up form can't send\nfrom a feed reader, so Calm replaces it with one button to the publisher's\nsign-up page. Links a publisher styled as buttons show as the same soft pill.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-signup-form-pill.jpg\" width=\"720\" alt=\"Sign-up forms on iPhone before and after Calm 1.5: before, email fields and buttons that can't work in a reader; after, one quiet button to the sign-up page\">\n\n**No file names under podcasts.** Under a podcast player, Calm drops the\nfile name or size in bytes the feed sends, and shows the episode's length\nwhen the feed gives it.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-podcast-caption-file-name.jpg\" width=\"720\" alt=\"A podcast episode before and after Calm 1.5: before, a hashed .mp3 file name under the player; after, the file name is gone; this feed gives no length, so there is no caption\">\n\n**Photo galleries stay in a row.** A Ghost gallery shows its photos side by\nside at one height, instead of each one stacked full width.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-gallery-row.jpg\" width=\"720\" alt=\"A Ghost photo gallery before and after Calm 1.5: before, each photo stacked full width; after, one row at a single height\">\n\n**Link cards are one quiet card.** A linked post from Substack, Ghost or\nWordPress shows as one card instead of loose text and counts.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-link-card.jpg\" width=\"720\" alt=\"A link card before and after Calm 1.5: before, loose text and a comment count; after, one quiet card\">\n\n**X posts follow dark mode.** When X's own script draws a post, it is dark\non a dark page, and the page shows outside the rounded corners of X and\nBluesky posts, where white tips used to show.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-x-embed-dark.jpg\" width=\"720\" alt=\"An X post in dark mode before and after Calm 1.5: before, a white card on the dark page; after, a dark card\">\n\n**Footnotes open in the text.** A footnote is a plain small number. Tap it\nand the note opens under that line and moves the text below down. Tap the\nnumber again, or press Escape on a Mac, to close it. It works with footnotes\nfrom Substack, Ghost, WordPress, Jekyll, Hugo, Pandoc, GitHub Markdown and\nDaring Fireball, and with feeds read through FreshRSS. On Six Colors, tapping\na footnote used to leave the app.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-footnote-popover.jpg\" width=\"720\" alt=\"A Six Colors footnote on iPhone before and after Calm 1.5: before, tapping the number opened the web page; after, the tapped note opens in the text under its line\">\n\n## More changes\n\n- A cover picture that repeats at the top of a post shows once, even when\n  the two are different sizes of the same file.\n- Captions sent as plain text under a picture look like captions.\n- The \"appeared first on\" line WordPress adds, and Medium's \"originally\n  published\" line, are gone. Posts end on their last paragraph.\n- Posts with no title, from Mastodon, Bluesky or micro.blog, no longer leave\n  an empty line above the date.\n- A video with no size set stays in its box instead of covering the line\n  below it. In dark mode the box is black from the start, with no white\n  flash.\n- Ghost toggles read as a question and its answer, and callouts get a tint.\n\n## Code and pictures on the Mac\n\n- Hover over a code block for a quiet Copy button, with the block's language\n  beside it. On a one-line command they sit at the end of the line, clear of\n  the command.\n- Code with line numbers, from Jekyll, is one block with quiet\n  numbers. This one is on iPhone too.\n- Click a large picture to see it bigger. Escape or another click closes\n  it. (Space doesn't: NetNewsWire keeps that key for itself.)\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.5.0-code-language.jpg\" width=\"720\" alt=\"Code blocks on the Mac in Calm 1.5: hovering shows the language and a Copy button\">\n\n## Reading style\n\nThese weren't broken before. They read more clearly now.\n\n- Headings step down clearly: a larger second-level heading over a smaller\n  third-level one, so a section and a subsection don't look alike.\n- Block quotes are upright in the text colour, set off by their rule,\n  instead of grey italics.\n- Bold words in a quote or caption keep that block's colour.\n- At larger text sizes the gap between paragraphs grows with the text, on\n  the Mac and on iPhone and iPad. The default size looks the same as before.\n- In light mode, code blocks, buttons and thin rules are a quiet grey\n  instead of cream.\n- With Increase Contrast on, grey text and thin rules are darker in light\n  mode and lighter in dark mode.\n- Japanese, Chinese, Korean, Arabic and Hebrew articles get a serif and line\n  rules that fit the script.\n\n## Smaller changes\n\n- MacRumors' deal buttons sit together, and Instagram's empty rows are gone.\n- Pull quotes sit between two thin rules and asides sit in a tinted box.\n- Task lists get a checkbox in place of the bullet.\n- Math written with KaTeX no longer appears twice.\n- Mastodon's custom emoji stay in the sentence at text size instead of\n  dropping onto a line of their own.\n- Pictures set beside the text take at most half the column, and stack on\n  iPhone.\n- Blank gaps from stray line breaks are closed.\n\n## Known limits\n\n- Black line drawings on a see-through background can still vanish in dark\n  mode.\n- X posts embedded as a plain frame stay white in dark mode. Making them\n  dark needed a reload, and Calm doesn't change an article after it shows.\n- X posts embedded as a plain frame are cut to a video-shaped box. Growing\n  them to their real height would move the text after the article shows.\n- Hugo's and Pygments' line-numbered code keeps two boxes and gets no Copy\n  button. Select the code to copy it.\n\n## Updating\n\nIf you have Calm 1.4.4, long articles will end with one faint line and an\nUpdate link for the next two weeks. On anything older, open\n[raisul.xyz/calm](https://raisul.xyz/calm#get) on the device, tap **Install\nin NetNewsWire** and choose Overwrite.\n\nTheme version 16."
+        },
+        {
+          "release": "v1.4.4",
+          "released_at": "2026-11-25T01:23:42Z",
+          "asset_name": "Calm.nnwtheme.zip",
+          "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.4.4/Calm.nnwtheme.zip",
+          "release_notes": "# Calm 1.4.4\n\nCalm 1.4.4 tidies what feeds leave behind, so articles read the same in\nCalm whatever published them.\n\n## Fixes\n\n- Empty paragraphs and blank separators no longer add gaps between\n  paragraphs. Blogger and many editors leave these in their feeds.\n- WordPress image captions with a fixed width no longer push the image off\n  the edge of an iPhone screen. Every block now stays inside the column.\n- Substack's restack and expand buttons under images are gone. They only\n  work on Substack.\n\n<img src=\"https://raw.githubusercontent.com/raisulchowdhury/calm-nnwtheme/main/assets/releases/1.4.4-substack-buttons.jpg\" width=\"720\" alt=\"The same Substack post in NetNewsWire before and after Calm 1.4.4: before, two grey buttons sit under the image; after, the image stands alone\">\n\n## Staying up to date\n\n- From now on, Calm tells you about new versions itself. In the two weeks\n  after a release, long articles end with one faint line and an Update link.\n  Calm checks GitHub at most once a week, only while you read a long article, and\n  sends nothing about what you read.\n- Subscribe to Calm's release feed in NetNewsWire to hear about new\n  versions: https://github.com/raisulchowdhury/calm-nnwtheme/releases.atom"
+        },
+        {
+          "release": "v1.4.3",
+          "released_at": "2026-11-19T03:08:07Z",
+          "asset_name": "Calm.nnwtheme.zip",
+          "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.4.3/Calm.nnwtheme.zip",
+          "release_notes": "# Calm 1.4.3\n\nCalm 1.4.3 makes the reading map reach the end of every article and lets\niPhone and iPad text follow your system text size.\n\n## Fixes\n\n- When an article's last few sections all fit on its final screen, each one\n  now gets its own place on the reading map, so clicking or scrolling to it\n  marks it as current. Before, only the last could ever be current.\n- The \"Bottom\" marker on articles without headings now scrolls to the true\n  end of the article instead of stopping about 96px short.\n\n## iPhone and iPad\n\n- Article text now follows the system text size (Dynamic Type) on iPhone and\n  iPad, like NetNewsWire's own theme. At the default size Calm looks the same\n  as before. On the Mac, Calm keeps following NetNewsWire's text size setting."
+        },
+        {
+          "release": "v1.4.2",
+          "released_at": "2026-11-19T01:40:06Z",
+          "asset_name": "Calm.nnwtheme.zip",
+          "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.4.2/Calm.nnwtheme.zip",
+          "release_notes": "# Calm 1.4.2\n\nCalm 1.4.2 fixes footnotes and gets ready for NetNewsWire 7.3.\n\n## Fixes\n\n- Footnote popovers are readable again. NetNewsWire places the popover inside\n  the footnote's superscript, and Calm's superscript styles collapsed every\n  line of the popover onto one. The popover now keeps body-sized text and line\n  height, and uses Calm's paper, rule, and shadow in light and dark\n  appearances. Thanks to @danieldickison for the report (#13).\n- Clicking a section on the reading map now marks that section as current.\n  Before, the map often highlighted and labeled the section above it.\n- The compact paragraph wrapping fix from August now ships under its own\n  version number. Reinstalling picks it up for anyone who installed before\n  August 30.\n\n## NetNewsWire 7.3\n\n- Adds `template7.3.html`. NetNewsWire 7.3 and later show an article's primary\n  image, audio, or video above the body and its other enclosures below it,\n  inside Calm's reading measure. Older versions keep using `template.html`.\n- The reading map watches the whole article, so late-loading media refreshes\n  its markers.\n\n## Credits\n\n- Calm's dark palette uses base values from Flexoki by Steph Ango (MIT)."
+        },
+        {
+          "release": "v1.4.1",
+          "released_at": "2026-08-23T16:08:53Z",
+          "asset_name": "Calm.nnwtheme.zip",
+          "asset_url": "https://github.com/raisulchowdhury/calm-nnwtheme/releases/download/v1.4.1/Calm.nnwtheme.zip",
+          "release_notes": "# Calm 1.4.1\n\nCalm 1.4.1 is a fundamentals release. It fixes compact iPhone typography,\npreserves authored image colors, and makes the reading map more selective,\nefficient, and accessible without adding reader chrome.\n\n## Reading fixes\n\n- Corrected the compact cascade so the one-point type bump and `1.48` line\n  height take effect without flattening NetNewsWire text-size preferences.\n- Removed light-mode `mix-blend-mode: multiply` from article images and SVGs.\n\n## Reading map\n\n- Hides the map for articles shorter than two viewport heights while continuing\n  to watch for images or other late content that makes the article long enough.\n- Hardens the existing structured-map selection around a coherent heading\n  hierarchy, filters duplicate and common utility headings, and caps the result\n  at eight body destinations.\n- Throttles scroll work to animation frames and caches heading offsets until a\n  real layout change occurs.\n- Refreshes geometry after resize, embedded-media load, or observed content\n  growth.\n- Applies `aria-current=\"location\"` to the active marker.\n- Cancels queued work and removes observers and listeners during compact Split\n  View teardown, then reconstructs cleanly when space returns.\n\nMarkers remain evenly spaced in 1.4.1. Proportional placement should only ship\nafter observation with real readers shows that it improves orientation.\n\n## Validation\n\nThe release adds WebKit coverage for compact typography, light-mode images,\nshort and long articles, mixed heading hierarchies, image/video/audio fixtures,\nmedia-driven reflow, Split View reconstruction, and active-marker\naccessibility. A canonical Chromium screenshot covers visual comparisons."
+        },
         {
           "release": "v1.4.0",
           "released_at": "2026-07-25T05:34:42Z",
@@ -158,31 +200,167 @@
       ]
     },
     {
+      "id": "dev.rylon.nnwtheme.cinder",
+      "name": "Cinder",
+      "creator_name": "Ryan Conway",
+      "creator_url": "https://github.com/Rylon/cinder-nnwtheme",
+      "author_github_url": "https://github.com/Rylon",
+      "repository": "Rylon/cinder-nnwtheme",
+      "repository_url": "https://github.com/Rylon/cinder-nnwtheme",
+      "description": "A calm, light-mode only reading theme for NetNewsWire. Cinder is a restyle of the excellent Ember by Dave Marquard. Ember is warm fiery colours, whereas Cinder is cooler blues, in light-mode only.",
+      "stars": 2,
+      "release": "v1.2",
+      "released_at": "2026-12-13T01:14:44Z",
+      "asset_name": "Cinder.nnwtheme.zip",
+      "asset_url": "https://github.com/Rylon/cinder-nnwtheme/releases/download/v1.2/Cinder.nnwtheme.zip",
+      "downloads": 472,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FRylon%2Fcinder-nnwtheme%2Freleases%2Fdownload%2Fv1.2%2FCinder.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/Rylon/cinder-nnwtheme/main/screenshots/theme-preview.png",
+      "release_notes": "### Bug Fixes \n\n* Small adjustment to text scaling, as it looked too large on some devices configurations.",
+      "release_history": [
+        {
+          "release": "v1.1",
+          "released_at": "2026-11-12T23:35:28Z",
+          "asset_name": "Cinder.nnwtheme.zip",
+          "asset_url": "https://github.com/Rylon/cinder-nnwtheme/releases/download/v1.1/Cinder.nnwtheme.zip",
+          "release_notes": "Brings in Ember's changes up to v2.16.  \n\n### Features\n- Podcasts, video, and attached photos get a design of their own: \n    - audio as a card with the episode's title (set in serif \"New York\" to match Cinder's titles) length, and size.\n    - video players and episode artwork leading the article.\n    - attached photos as a gallery after it.\n    - _note:_ This feature requires NetNewsWire 7.3.\n- Footnote popovers updated for NetNewsWire's new presentation. \n- Headings break into lines of even length, and paragraphs avoid a lone word on their last line. \n- Finder's Get Info window shows the theme's version and copyright.  \n\n### Bug Fixes \n- Footnotes open in articles synced through Feedly, FreshRSS, and Miniflux. \n- Footnote markers no longer wrap apart from their word. \n- Unconverted footnote markers stay visible on iOS. \n- An opening note in brackets is set in grey, as a note about the article. \n- WordPress: spacer blocks are hidden, embed cards are sized and lose their repeated link, and the \"appeared first on\" line is dropped. \n- macOS articles that open with a player keep the full column width."
+        },
+        {
+          "release": "v1.0",
+          "released_at": "2026-10-15T00:49:06Z",
+          "asset_name": "Cinder.nnwtheme.zip",
+          "asset_url": "https://github.com/Rylon/cinder-nnwtheme/releases/download/v1.0/Cinder.nnwtheme.zip",
+          "release_notes": "The first release of Cinder, a light-only reading theme for NetNewsWire. It's a restyle of [Ember](https://github.com/dave-atx/ember-nnw-theme) by Dave Marquard, so articles stay in light mode even when the rest of your system is dark.\n\nCinder is a separate theme from Ember, so the two can be installed side by side.\n\n### What's different from Ember\n\n- **Light only, in NetNewsWire's blue.** A warm off-white ground with NetNewsWire's default accent, `#086AEE`. Dark mode is deliberately switched off, so articles look the same whatever the system appearance.\n- **Serif headings and quotations.** Headings and quoted text are set in Apple's New York serif against the SF Pro body, so a quotation reads as a different voice.\n- **Quotation marks on quotes.** Each quotation opens with an oversized blue quote mark beside the text.\n- **Citation links.** When a citation contains only a bare hyperlink, it is no longer uppercased, as uppercase hyperlinks look weird.\n- **Quieter openings.** No drop cap and no accent bars over section headings.\n- **Spaced code blocks.** Code blocks get the same space around them as a paragraph.\n- **WordPress image comparison support.** WordPress (Jetpack)'s before/after slider doesn't work over RSS, so we show both images stacked and labelled **Before** and **After**.\n\nEverything else comes from Ember 2.10: full-bleed images, serif italic captions, footnote popovers for Markdown, Substack and WordPress formats, and Dynamic-type support for macOS, iOS and iPadOS.\n\n### Install\n\n- **macOS:** unzip `Cinder.nnwtheme.zip` and double-click `Cinder.nnwtheme`.\n- **iOS / iPadOS:** open the `.zip` and share it to NetNewsWire.\n\nThen choose **Cinder** as your article theme in NetNewsWire's settings."
+        }
+      ]
+    },
+    {
       "id": "com.ducmbui.themes.compakt",
       "name": "Compakt",
       "creator_name": "Duc",
       "creator_url": "https://ducmbui.com",
-      "author_github_url": "https://github.com/bmndc",
-      "repository": "bmndc/Compakt.nnwtheme",
-      "repository_url": "https://github.com/bmndc/Compakt.nnwtheme",
+      "author_github_url": "https://github.com/ducmbuii",
+      "repository": "ducmbuii/Compakt.nnwtheme",
+      "repository_url": "https://github.com/ducmbuii/Compakt.nnwtheme",
       "description": "An information-dense yet professional theme for NetNewsWire.",
       "stars": 0,
       "release": "1.1",
       "released_at": "2026-04-17T09:15:58Z",
       "asset_name": "Compakt.nnwtheme.zip",
-      "asset_url": "https://github.com/bmndc/Compakt.nnwtheme/releases/download/1.1/Compakt.nnwtheme.zip",
-      "downloads": 197,
-      "downloads_last_7_days": 175,
-      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fbmndc%2FCompakt.nnwtheme%2Freleases%2Fdownload%2F1.1%2FCompakt.nnwtheme.zip",
-      "screenshot_url": "https://raw.githubusercontent.com/bmndc/Compakt.nnwtheme/main/screenshot.png",
+      "asset_url": "https://github.com/ducmbuii/Compakt.nnwtheme/releases/download/1.1/Compakt.nnwtheme.zip",
+      "downloads": 713,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fducmbuii%2FCompakt.nnwtheme%2Freleases%2Fdownload%2F1.1%2FCompakt.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/ducmbuii/Compakt.nnwtheme/main/screenshot.png",
       "release_notes": null,
       "release_history": [
         {
           "release": "1.0",
           "released_at": "2026-01-28T19:27:21Z",
           "asset_name": "Compakt.nnwtheme.zip",
-          "asset_url": "https://github.com/bmndc/Compakt.nnwtheme/releases/download/1.0/Compakt.nnwtheme.zip",
+          "asset_url": "https://github.com/ducmbuii/Compakt.nnwtheme/releases/download/1.0/Compakt.nnwtheme.zip",
           "release_notes": null
+        }
+      ]
+    },
+    {
+      "id": "com.shanehendry.daisy",
+      "name": "Daisy",
+      "creator_name": "Shane Hendry",
+      "creator_url": "https://daisyrss.com",
+      "author_github_url": "https://github.com/shane-hendry",
+      "repository": "shane-hendry/daisy",
+      "repository_url": "https://github.com/shane-hendry/daisy",
+      "description": "Thoughtful typography and one house style, set in New York, a refined serif.",
+      "stars": 20,
+      "release": "v1.0.4",
+      "released_at": "2026-12-20T16:59:07Z",
+      "asset_name": "Daisy.nnwtheme.zip",
+      "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.4/Daisy.nnwtheme.zip",
+      "downloads": 1284,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fshane-hendry%2Fdaisy%2Freleases%2Fdownload%2Fv1.0.4%2FDaisy.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/shane-hendry/daisy/refs/tags/v1.0.4/screenshots/daisy-themepreview.png",
+      "release_notes": "Daisy and Daisy Sans 1.0.4 (theme Version 30).\n\n## Fixed\n\n- Fixed small bugs with title typography.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme.",
+      "release_history": [
+        {
+          "release": "v1.0.3",
+          "released_at": "2026-12-19T21:57:33Z",
+          "asset_name": "Daisy.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.3/Daisy.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.3 (theme Version 29).\n\n## New\n\n- **Full-width images.** Pictures and videos that run edge to edge no longer leave a thin gap on the right in NetNewsWire for iPhone and iPad.\n- **Verse blocks.** WordPress Verse blocks, which keep their exact line breaks, now read as article text instead of code.\n- **Titles.** Quote marks that hang beside a title stay closer to the title’s size on narrow screens, and large titles have slightly tighter line spacing.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.2",
+          "released_at": "2026-11-22T14:53:34Z",
+          "asset_name": "Daisy.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.2/Daisy.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.2 (theme Version 28).\n\n## New\n\n- **Small images.** Tiny thumbnails used as an article’s main image, such as commit avatars and movie posters, are now hidden instead of stretched into a blur.\n- **Update notices.** They now stay up for 5 days after a release, and appear on articles of about 250 words or more.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.1",
+          "released_at": "2026-11-17T20:28:03Z",
+          "asset_name": "Daisy.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.1/Daisy.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.1 (theme Version 27).\n\n## New\n\n- **Title fit.** Long titles that looked under-filled now scale up.\n- **Italics in titles.** Italic words in headlines now render cleanly in both Daisy and Daisy Sans.\n- **Main media.** Support for NetNewsWire 7.3’s main article image, audio or video, with captions.\n- **Linked posts.** Posts that wrap their link in the body (“Linking to…” and “Read it at…”) are cleaned up, and the address moves to a source line under the title.\n- **Odds and ends.** Transparent videos no longer show a black background, and Lemmy and PieFed images have better spacing.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-11-06T00:43:35Z",
+          "asset_name": "Daisy.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.0/Daisy.nnwtheme.zip",
+          "release_notes": "First stable release of Daisy and Daisy Sans (theme Version 26).\n\n## New\n\n- **Daisy and Daisy Sans 1.0.**\n- **Code blocks.** Cleaner, more readable code in articles.\n- **Enclosures.** Support for audio and video attachments in articles.\n- **Block quotes.** Fixed quote formatting on untitled posts.\n- **Odds and ends.** More polish across headers, bylines, and typography.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        }
+      ]
+    },
+    {
+      "id": "com.shanehendry.daisy-sans",
+      "name": "Daisy Sans",
+      "creator_name": "Shane Hendry",
+      "creator_url": "https://daisyrss.com",
+      "author_github_url": "https://github.com/shane-hendry",
+      "repository": "shane-hendry/daisy",
+      "repository_url": "https://github.com/shane-hendry/daisy",
+      "description": "Thoughtful typography and one house style, set in SF Pro, a modern sans serif.",
+      "stars": 20,
+      "release": "v1.0.4",
+      "released_at": "2026-12-20T16:59:07Z",
+      "asset_name": "Daisy.Sans.nnwtheme.zip",
+      "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.4/Daisy.Sans.nnwtheme.zip",
+      "downloads": 1260,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fshane-hendry%2Fdaisy%2Freleases%2Fdownload%2Fv1.0.4%2FDaisy.Sans.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/shane-hendry/daisy/refs/tags/v1.0.4/screenshots/daisysans-themepreview.png",
+      "release_notes": "Daisy and Daisy Sans 1.0.4 (theme Version 30).\n\n## Fixed\n\n- Fixed small bugs with title typography.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme.",
+      "release_history": [
+        {
+          "release": "v1.0.3",
+          "released_at": "2026-12-19T21:57:33Z",
+          "asset_name": "Daisy.Sans.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.3/Daisy.Sans.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.3 (theme Version 29).\n\n## New\n\n- **Full-width images.** Pictures and videos that run edge to edge no longer leave a thin gap on the right in NetNewsWire for iPhone and iPad.\n- **Verse blocks.** WordPress Verse blocks, which keep their exact line breaks, now read as article text instead of code.\n- **Titles.** Quote marks that hang beside a title stay closer to the title’s size on narrow screens, and large titles have slightly tighter line spacing.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.2",
+          "released_at": "2026-11-22T14:53:34Z",
+          "asset_name": "Daisy.Sans.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.2/Daisy.Sans.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.2 (theme Version 28).\n\n## New\n\n- **Small images.** Tiny thumbnails used as an article’s main image, such as commit avatars and movie posters, are now hidden instead of stretched into a blur.\n- **Update notices.** They now stay up for 5 days after a release, and appear on articles of about 250 words or more.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.1",
+          "released_at": "2026-11-17T20:28:03Z",
+          "asset_name": "Daisy.Sans.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.1/Daisy.Sans.nnwtheme.zip",
+          "release_notes": "Daisy and Daisy Sans 1.0.1 (theme Version 27).\n\n## New\n\n- **Title fit.** Long titles that looked under-filled now scale up.\n- **Italics in titles.** Italic words in headlines now render cleanly in both Daisy and Daisy Sans.\n- **Main media.** Support for NetNewsWire 7.3’s main article image, audio or video, with captions.\n- **Linked posts.** Posts that wrap their link in the body (“Linking to…” and “Read it at…”) are cleaned up, and the address moves to a source line under the title.\n- **Odds and ends.** Transparent videos no longer show a black background, and Lemmy and PieFed images have better spacing.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-11-06T00:43:35Z",
+          "asset_name": "Daisy.Sans.nnwtheme.zip",
+          "asset_url": "https://github.com/shane-hendry/daisy/releases/download/v1.0.0/Daisy.Sans.nnwtheme.zip",
+          "release_notes": "First stable release of Daisy and Daisy Sans (theme Version 26).\n\n## New\n\n- **Daisy and Daisy Sans 1.0.**\n- **Code blocks.** Cleaner, more readable code in articles.\n- **Enclosures.** Support for audio and video attachments in articles.\n- **Block quotes.** Fixed quote formatting on untitled posts.\n- **Odds and ends.** More polish across headers, bylines, and typography.\n\nInstall: download **Daisy.nnwtheme.zip** or **Daisy.Sans.nnwtheme.zip** below, unzip, and double-click the theme."
         }
       ]
     },
@@ -200,12 +378,62 @@
       "released_at": "2024-11-15T05:02:23Z",
       "asset_name": "Default-Serif.nnwtheme.zip",
       "asset_url": "https://github.com/mischreiber/nnw-themes/releases/download/v0.1/Default-Serif.nnwtheme.zip",
-      "downloads": 632,
-      "downloads_last_7_days": 144,
+      "downloads": 1189,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fmischreiber%2Fnnw-themes%2Freleases%2Fdownload%2Fv0.1%2FDefault-Serif.nnwtheme.zip",
       "screenshot_url": "https://raw.githubusercontent.com/mischreiber/nnw-themes/refs/tags/v0.1/images/Default-Serif-light.png",
       "release_notes": "* Initial repo upload\n* Adding `Default-Serif` theme\n\n**Full Changelog**: https://github.com/mischreiber/nnw-themes/commits/v0.1",
       "release_history": []
+    },
+    {
+      "id": "com.netnewswire.themes.default_",
+      "name": "Default_",
+      "creator_name": "Nate Contino",
+      "creator_url": "https://lambdalatitudinarians.org/",
+      "author_github_url": "https://github.com/nathan-contino",
+      "repository": "nathan-contino/NetNewsWire-Themes",
+      "repository_url": "https://github.com/nathan-contino/NetNewsWire-Themes",
+      "description": "Themes I created custom for my the NetNewsWire RSS client.",
+      "stars": 1,
+      "release": "ubuntu-and-compact",
+      "released_at": "2026-11-18T02:38:47Z",
+      "asset_name": "Compact.nnwtheme.zip",
+      "asset_url": "https://github.com/nathan-contino/NetNewsWire-Themes/releases/download/ubuntu-and-compact/Compact.nnwtheme.zip",
+      "downloads": 259,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fnathan-contino%2FNetNewsWire-Themes%2Freleases%2Fdownload%2Fubuntu-and-compact%2FCompact.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/nathan-contino/NetNewsWire-Themes/main/theme-preview.png",
+      "release_notes": "Ubuntu and Compact themes",
+      "release_history": []
+    },
+    {
+      "id": "com.jpEnterprises.dismal-scientist",
+      "name": "Dismal Scientist",
+      "creator_name": "Justin Purnell",
+      "creator_url": "https://justinpurnell.com",
+      "author_github_url": "https://github.com/jpurnell",
+      "repository": "jpurnell/netnewswire-themes",
+      "repository_url": "https://github.com/jpurnell/netnewswire-themes",
+      "description": "A serif for headlines and text, a red rule above the title, a two-line drop cap, and a condensed sans for bylines and captions. Light and dark.",
+      "stars": 0,
+      "release": "v1.4.1",
+      "released_at": "2026-12-23T23:02:01Z",
+      "asset_name": "Dismal.Scientist.nnwtheme.zip",
+      "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.1/Dismal.Scientist.nnwtheme.zip",
+      "downloads": 31,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fjpurnell%2Fnetnewswire-themes%2Freleases%2Fdownload%2Fv1.4.1%2FDismal.Scientist.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/jpurnell/netnewswire-themes/refs/tags/v1.4.1/screenshots/dismal-scientist.png",
+      "release_notes": "Video players fill the column exactly: the stylesheet removes WebKit's default 2px iframe border, which made a full-width YouTube player run past the right edge with a light frame. Built from DesignTokens 1.4.1.",
+      "release_history": [
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-12-23T21:53:22Z",
+          "asset_name": "Dismal.Scientist.nnwtheme.zip",
+          "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.0/Dismal.Scientist.nnwtheme.zip",
+          "release_notes": "Four NetNewsWire article themes, generated by DesignTokens 1.4.0 and checked in WebKit (Mac, iPhone and iPad; light and dark; large text).\n\n- **Swiss**: the system sans, a heavy ink rule above the headline.\n- **Pink Sheet**: salmon paper, a display serif for headlines, a clean sans for text.\n- **Dismal Scientist**: serif headlines and text, a red title rule and a two-line drop cap.\n- **Legacy Accessible**: plain, light only, a colour-blind-aware palette.\n\nDownload a zip, unzip it and double-click the .nnwtheme folder."
+        }
+      ]
     },
     {
       "id": "com.52chinaweb.themes.elegant",
@@ -216,13 +444,13 @@
       "repository": "ChangJun2019/elegant-nnw",
       "repository_url": "https://github.com/ChangJun2019/elegant-nnw",
       "description": "Theme for NetNewsWire RSS Reader",
-      "stars": 8,
+      "stars": 9,
       "release": "v0.1.16",
       "released_at": "2025-04-08T03:58:03Z",
       "asset_name": "Elegant.nnwtheme.zip",
       "asset_url": "https://github.com/ChangJun2019/elegant-nnw/releases/download/v0.1.16/Elegant.nnwtheme.zip",
-      "downloads": 1254,
-      "downloads_last_7_days": 261,
+      "downloads": 1841,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FChangJun2019%2Felegant-nnw%2Freleases%2Fdownload%2Fv0.1.16%2FElegant.nnwtheme.zip",
       "screenshot_url": "https://raw.githubusercontent.com/ChangJun2019/elegant-nnw/main/screenshots/elegant-theme-light.png",
       "release_notes": "*No significant changes*\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/ChangJun2019/elegant-nnw/compare/v0.1.15...v0.1.16)",
@@ -273,17 +501,129 @@
       "repository": "dave-atx/ember-nnw-theme",
       "repository_url": "https://github.com/dave-atx/ember-nnw-theme",
       "description": "Magazine-like theme for NetNewsWire.",
-      "stars": 4,
-      "release": "v2.4",
-      "released_at": "2026-09-24T03:31:26Z",
+      "stars": 17,
+      "release": "v2.20",
+      "released_at": "2026-12-18T16:48:29Z",
       "asset_name": "Ember.nnwtheme.zip",
-      "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.4/Ember.nnwtheme.zip",
-      "downloads": 776,
-      "downloads_last_7_days": 548,
-      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fdave-atx%2Fember-nnw-theme%2Freleases%2Fdownload%2Fv2.4%2FEmber.nnwtheme.zip",
+      "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.20/Ember.nnwtheme.zip",
+      "downloads": 4004,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fdave-atx%2Fember-nnw-theme%2Freleases%2Fdownload%2Fv2.20%2FEmber.nnwtheme.zip",
       "screenshot_url": "https://raw.githubusercontent.com/dave-atx/ember-nnw-theme/main/screenshots/theme-preview.png",
-      "release_notes": "## 2.4 — 2026-09-24\n\n### Bug Fixes\n- Wrap the opening paragraph under a feed-floated icon",
+      "release_notes": "## 2.20 — 2026-12-18\n\n### Bug Fixes\n- Keep a contraction's apostrophe out of the drop cap\n- Hang the drop cap's quotation mark and skip openers a cap doesn't suit",
       "release_history": [
+        {
+          "release": "v2.19",
+          "released_at": "2026-12-12T17:36:14Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.19/Ember.nnwtheme.zip",
+          "release_notes": "## 2.19 — 2026-12-12\n\n### Bug Fixes\n- Keep a link's underline off the drop cap (#10) (#11)"
+        },
+        {
+          "release": "v2.18",
+          "released_at": "2026-12-05T21:40:56Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.18/Ember.nnwtheme.zip",
+          "release_notes": "## 2.18 — 2026-12-05\n\n### Bug Fixes\n- Keep the untitled dateline's gap under NetNewsWire 7.4 (#9)"
+        },
+        {
+          "release": "v2.17",
+          "released_at": "2026-11-18T00:21:16Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.17/Ember.nnwtheme.zip",
+          "release_notes": "## 2.17 — 2026-11-18\n\n### Bug Fixes\n- Give a feed's aside a paragraph gap and the note gray"
+        },
+        {
+          "release": "v2.16",
+          "released_at": "2026-11-11T22:06:36Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.16/Ember.nnwtheme.zip",
+          "release_notes": "## 2.16 — 2026-11-11\n\n### Features\n- Refresh footnote popovers for NetNewsWire's new presentation\n- Balance headings and avoid lone last-line words\n- Set the drop cap with initial-letter\n\n### Bug Fixes\n- Keep the full column on macOS articles that open with a player\n- Keep footnote markers with their word under text-wrap: pretty\n\n### Refactor\n- Target NetNewsWire's Safari 18 floor\n- Lay out the masthead with grid instead of a table"
+        },
+        {
+          "release": "v2.15",
+          "released_at": "2026-11-10T02:27:17Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.15/Ember.nnwtheme.zip",
+          "release_notes": "## 2.15 — 2026-11-10\n\n### Bug Fixes\n- Show the version in Finder's Get Info window\n\n### Documentation\n- Use bump for the Get Info version\n\n### Testing\n- Cover a lone image enclosure and fix the caption fixture"
+        },
+        {
+          "release": "v2.14",
+          "released_at": "2026-11-09T23:25:24Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.14/Ember.nnwtheme.zip",
+          "release_notes": "## 2.14 — 2026-11-09\n\n### Features\n- Show the version and copyright in Finder's Get Info\n\n### Bug Fixes\n- Place lead media with NetNewsWire 7.3's primary media macro\n\n### Refactor\n- Drop the script that lifted enclosures above the body\n\n### Testing\n- Cover featured images and captions in primary media"
+        },
+        {
+          "release": "v2.13",
+          "released_at": "2026-11-06T18:54:53Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.13/Ember.nnwtheme.zip",
+          "release_notes": "## 2.13 — 2026-11-06\n\n### Bug Fixes\n- Open footnotes in articles synced through Feedly\n- Hide WordPress spacer blocks\n- Hide the \"appeared first on\" line WordPress feeds end with\n- Size WordPress embed cards and drop their repeated link\n- Skip the drop cap when the article opens with a symbol\n\n### Testing\n- Load the Feedly fixture from the feed's home page"
+        },
+        {
+          "release": "v2.12",
+          "released_at": "2026-11-05T17:31:58Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.12/Ember.nnwtheme.zip",
+          "release_notes": "## 2.12 — 2026-11-05\n\n### Bug Fixes\n- Keep unconverted footnote markers visible on iOS\n- Open footnotes in articles synced through FreshRSS and Miniflux\n- Skip the drop cap on an opening aside in parentheses"
+        },
+        {
+          "release": "v2.11",
+          "released_at": "2026-11-01T07:53:26Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.11/Ember.nnwtheme.zip",
+          "release_notes": "## 2.11 — 2026-11-01\n\n### Features\n- Give podcasts, video, and attached photos their own design\n\n### Bug Fixes\n- Skip the drop cap when an article opens with a list or heading\n\n### Refactor\n- Gather feed quirks into their own section\n\n### Testing\n- Replace enclosure fixtures with captured articles"
+        },
+        {
+          "release": "v2.10",
+          "released_at": "2026-10-13T07:01:15Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.10/Ember.nnwtheme.zip",
+          "release_notes": "## 2.10 — 2026-10-13\n\n### Bug Fixes\n- Style MacStories captions through Miniflux and keep the drop cap off captions\n\n### Testing\n- Add MacStories-through-Miniflux captions and NASA Photojournal fixtures"
+        },
+        {
+          "release": "v2.9",
+          "released_at": "2026-10-13T05:31:43Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.9/Ember.nnwtheme.zip",
+          "release_notes": "## 2.9 — 2026-10-13\n\n### Bug Fixes\n- Float WordPress aligned images and lay out block galleries\n\n### Features\n- Set captions apart in serif italic\n\n### Refactor\n- Resolve Biome lint findings in the template\n\n### Testing\n- Add the nnw-theme platform fixtures"
+        },
+        {
+          "release": "v2.8",
+          "released_at": "2026-10-12T17:51:35Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.8/Ember.nnwtheme.zip",
+          "release_notes": "## 2.8 — 2026-10-12\n\n### Bug Fixes\n- Float MacStories app icons when Miniflux strips their wrapper"
+        },
+        {
+          "release": "v2.7",
+          "released_at": "2026-10-12T17:38:00Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.7/Ember.nnwtheme.zip",
+          "release_notes": "## 2.7 — 2026-10-12\n\n### Bug Fixes\n- Float MacStories app icons beside their headings\n- Keep feed-floated images beside the text, not over it"
+        },
+        {
+          "release": "v2.6",
+          "released_at": "2026-09-30T15:30:37Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.6/Ember.nnwtheme.zip",
+          "release_notes": "## 2.6 — 2026-09-30\n\n### Bug Fixes\n- Keep narrow images at their own size, lined up with the text (#6)"
+        },
+        {
+          "release": "v2.5",
+          "released_at": "2026-09-28T17:38:11Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.5/Ember.nnwtheme.zip",
+          "release_notes": "## 2.5 — 2026-09-28\n\n### Bug Fixes\n- Space a bare lede image from the opening paragraph\n- Lay out Ghost editor cards"
+        },
+        {
+          "release": "v2.4",
+          "released_at": "2026-09-24T03:31:26Z",
+          "asset_name": "Ember.nnwtheme.zip",
+          "asset_url": "https://github.com/dave-atx/ember-nnw-theme/releases/download/v2.4/Ember.nnwtheme.zip",
+          "release_notes": "## 2.4 — 2026-09-24\n\n### Bug Fixes\n- Wrap the opening paragraph under a feed-floated icon"
+        },
         {
           "release": "v2.3",
           "released_at": "2026-09-23T21:53:36Z",
@@ -386,16 +726,116 @@
       "repository": "frznv/NetNewsWire-Flexoki",
       "repository_url": "https://github.com/frznv/NetNewsWire-Flexoki",
       "description": "Flexoki theme for RSS reader NetNewsWire.",
-      "stars": 4,
+      "stars": 3,
       "release": "v1",
       "released_at": "2025-04-26T14:21:20Z",
       "asset_name": "Flexoki.nnwtheme.zip",
       "asset_url": "https://github.com/frznv/NetNewsWire-Flexoki/releases/download/v1/Flexoki.nnwtheme.zip",
-      "downloads": 279,
-      "downloads_last_7_days": 175,
+      "downloads": 821,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffrznv%2FNetNewsWire-Flexoki%2Freleases%2Fdownload%2Fv1%2FFlexoki.nnwtheme.zip",
       "screenshot_url": null,
       "release_notes": "Initial release of NNW Flexoki Theme.",
+      "release_history": []
+    },
+    {
+      "id": "com.zengkaimin.netnewswire.folio",
+      "name": "Folio",
+      "creator_name": "zengkaimin",
+      "creator_url": "https://github.com/zengkaimin/folio-nnwtheme",
+      "author_github_url": "https://github.com/zengkaimin",
+      "repository": "zengkaimin/folio-nnwtheme",
+      "repository_url": "https://github.com/zengkaimin/folio-nnwtheme",
+      "description": "A Kami-inspired NetNewsWire theme with streaming bilingual translation, AI takeaways, Raindrop highlights, and interactive knowledge diagrams.",
+      "stars": 1,
+      "release": "v1.1.3",
+      "released_at": "2026-12-06T04:30:59Z",
+      "asset_name": "Folio.nnwtheme.zip",
+      "asset_url": "https://github.com/zengkaimin/folio-nnwtheme/releases/download/v1.1.3/Folio.nnwtheme.zip",
+      "downloads": 164,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fzengkaimin%2Ffolio-nnwtheme%2Freleases%2Fdownload%2Fv1.1.3%2FFolio.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/zengkaimin/folio-nnwtheme/main/screenshots/folio-preview.png",
+      "release_notes": "# Folio 1.1.3\n\nFolio 1.1.3 makes upgrading effortless without losing your existing AI keys or\nRaindrop token on Mac, iPad, and iPhone.\n\n## Improvements\n\n- **Overwrite protection for configured installs**: when your `stylesheet.css`\n  already contains custom keys or settings, the in-article update notice routes\n  you to **Copy config & upgrade ↗** instead of a raw `netnewswire://` overwrite\n  that would clear `stylesheet.css`—copying your config locally with zero\n  secrets in any URL.\n- **1-click clipboard restore on the Setup Hub**: copy your settings from\n  Folio's Settings panel (or click the safe update link), open\n  [Folio Install & Setup Hub](https://zengkaimin.github.io/folio-nnwtheme/), and\n  tap **Paste Config** (or press `⌘V`) to restore all 7 fields immediately\n  without finding an old `.zip` file.\n- **Mac lossless 1-line upgrade**: Mac users who already configured Folio can\n  copy **Mac: Lossless Upgrade (Keep Keys)** to pull the latest release while\n  automatically backing up and restoring their existing `stylesheet.css` keys in\n  place.",
+      "release_history": [
+        {
+          "release": "v1.1.2",
+          "released_at": "2026-12-05T22:36:05Z",
+          "asset_name": "Folio.nnwtheme.zip",
+          "asset_url": "https://github.com/zengkaimin/folio-nnwtheme/releases/download/v1.1.2/Folio.nnwtheme.zip",
+          "release_notes": "# Folio 1.1.2\n\nFolio 1.1.2 locks horizontal page movement on iPhone and iPad so articles read\nlike a rock-solid native column, and refines the icon set across both the theme\nand the Install Hub.\n\n## Fixes & Polish\n\n- **Zero horizontal page drift on mobile**: locked root horizontal overflow and\n  overscroll on iPhone and iPad while keeping vertical scrolling and pinch-zoom\n  native. Bare feed `<table>` elements not wrapped by NetNewsWire now wrap\n  automatically so wide tables and `<pre>` code blocks scroll smoothly inside\n  their own containers without moving the page; embedded `<svg>`, `<canvas>`,\n  and long URLs / inline `<code>` paths stay strictly inside the reading column.\n- **Minimalist `1.5px` stroke icons**: redrew and unified every icon across\n  Folio's article toolbar, selection bar, highlights drawer, Knowledge Diagram\n  Studio, code copy button, and [Folio Install & Setup Hub](https://zengkaimin.github.io/folio-nnwtheme/)\n  with cleaner geometry, lighter stroke weight, and live `eye` / `eye-off`\n  key visibility toggles."
+        },
+        {
+          "release": "v1.1.1",
+          "released_at": "2026-11-30T01:39:37Z",
+          "asset_name": "Folio.nnwtheme.zip",
+          "asset_url": "https://github.com/zengkaimin/folio-nnwtheme/releases/download/v1.1.1/Folio.nnwtheme.zip",
+          "release_notes": "# Folio 1.1.1\n\nFolio 1.1.1 polishes first-time onboarding for both global and Chinese readers\nacross macOS, iPadOS, and iOS.\n\n## Improvements\n\n- **System-language UI out of the box**: unconfigured installs now follow your\n  macOS / iOS language automatically (English on English systems, Simplified\n  Chinese on Chinese systems), while keeping manual `en` / `zh` overrides.\n- **In-article shortcut to the Web Configurator**: the Settings panel now links\n  directly to [Folio Web Configurator](https://zengkaimin.github.io/folio-nnwtheme/)\n  for users who install the default bundle from NetNewsWire Theme Marketplace.\n- **Sharper macOS & iOS import steps**: clarifies Safari auto-unzip behavior on\n  macOS, adds the explicit iOS Files unzip step before importing into\n  NetNewsWire, shows an honest \"API key not set\" summary in the configurator\n  when a provider preset is selected without a key, and reorganizes the README\n  into a clear bilingual guide."
+        },
+        {
+          "release": "v1.1.0",
+          "released_at": "2026-11-29T02:41:59Z",
+          "asset_name": "Folio.nnwtheme.zip",
+          "asset_url": "https://github.com/zengkaimin/folio-nnwtheme/releases/download/v1.1.0/Folio.nnwtheme.zip",
+          "release_notes": "# Folio 1.1.0\n\nFolio 1.1.0 upgrades highlights management into a true side-by-side study\nworkflow and introduces a zero-upload web configurator for Mac, iPhone, and iPad.\n\n## What's New\n\n- **Side-by-side Highlights Drawer on desktop**: on windows `900px` and wider,\n  Highlights & Notes opens as a non-modal right-side Kami parchment drawer while\n  gently shifting the article column left so no text is obscured. Click any\n  highlight quote to jump and flash it in the article while keeping your notes\n  open. Narrow screens and phones slide up a clean bottom sheet.\n- **Inline card editing**: recolor any highlight with 4-color ink dots, click\n  to add or edit notes in place (`⌘/Ctrl + Enter` to save, `Esc` to cancel\n  without dismissing the drawer), or delete with a 5-second undo toast synced\n  directly with Raindrop.io.\n- **Quiet end-of-article summary bar**: articles with highlights now close with\n  a restrained hairline bar offering one-click access to the highlights drawer\n  and Knowledge Diagram Studio.\n- **Local Web Configurator**: configure Folio visually at\n  [zengkaimin.github.io/folio-nnwtheme](https://zengkaimin.github.io/folio-nnwtheme/)\n  (100% local in-browser ZIP generation, offline single-file HTML export, keys\n  never stored by default, and drag-and-drop upgrade from older zips)."
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-11-27T04:41:24Z",
+          "asset_name": "Folio.nnwtheme.zip",
+          "asset_url": "https://github.com/zengkaimin/folio-nnwtheme/releases/download/v1.0.0/Folio.nnwtheme.zip",
+          "release_notes": "# Folio 1.0.0\n\nFolio 1.0.0 is the first release of **Folio**, a NetNewsWire theme for macOS,\niPadOS, and iOS built on [Calm](https://github.com/raisulchowdhury/calm-nnwtheme)\n(MIT) and redesigned in the warm parchment and ink-blue serif aesthetic of Kami (紙).\n\n## Highlights\n\n- **Kami (紙) editorial surface**: warm parchment paper (`#f5f4ed`), ivory\n  cards (`#faf9f5`), single ink-blue accent (`#1B365D`), warm olive-charcoal\n  dark mode (`#141413`), and a system serif stack (`TsangerJinKai02` /\n  `Charter` / `Source Han Serif SC` / `Songti SC` / `YuMincho`) with\n  `lining-nums tabular-nums` and traditional CJK emphasis dots (`<em>`).\n- **Streaming bilingual reading**: paragraph-by-paragraph SSE translation from\n  any OpenAI-compatible endpoint, translation-only reading mode with tap-to-peek\n  original text, one-tap target presets (`中文` / `日本語` / `English`), and\n  Chinese/English/Auto UI language switching (`--calm-ui-lang`).\n- **AI takeaways with source citations**: streaming 3–5 bullet summary cards\n  with clickable `[1]` paragraph jump badges.\n- **Raindrop.io highlights and margin notes**: four-color highlights, margin\n  notes on wide screens, scroll-edge highlight map, touch-friendly near-selection\n  toolbar, and an overview sheet with Markdown export.\n- **Knowledge Diagram Studio**: on-demand Obsidian Pele SVG diagrams across\n  highlights or the full article (`结构 / 因果 / 行动 / 对比` with `1–4` Mac\n  shortcuts), click-to-drill-down nodes, multi-tab persistence, and one-click\n  Obsidian Markdown archival.\n- **Independent theme identity**: ships as `Folio.nnwtheme`\n  (`com.zengkaimin.netnewswire.folio`, build 1), so it installs alongside\n  existing NetNewsWire themes without overwriting them."
+        }
+      ]
+    },
+    {
+      "id": "com.jpEnterprises.legacy-accessible",
+      "name": "Legacy Accessible",
+      "creator_name": "Justin Purnell",
+      "creator_url": "https://justinpurnell.com",
+      "author_github_url": "https://github.com/jpurnell",
+      "repository": "jpurnell/netnewswire-themes",
+      "repository_url": "https://github.com/jpurnell/netnewswire-themes",
+      "description": "A plain, light-only theme built around a colour-blind-aware palette, with the system sans and high-contrast text.",
+      "stars": 0,
+      "release": "v1.4.1",
+      "released_at": "2026-12-23T23:02:01Z",
+      "asset_name": "Legacy.Accessible.nnwtheme.zip",
+      "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.1/Legacy.Accessible.nnwtheme.zip",
+      "downloads": 31,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fjpurnell%2Fnetnewswire-themes%2Freleases%2Fdownload%2Fv1.4.1%2FLegacy.Accessible.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/jpurnell/netnewswire-themes/refs/tags/v1.4.1/screenshots/legacy-accessible.png",
+      "release_notes": "Video players fill the column exactly: the stylesheet removes WebKit's default 2px iframe border, which made a full-width YouTube player run past the right edge with a light frame. Built from DesignTokens 1.4.1.",
+      "release_history": [
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-12-23T21:53:22Z",
+          "asset_name": "Legacy.Accessible.nnwtheme.zip",
+          "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.0/Legacy.Accessible.nnwtheme.zip",
+          "release_notes": "Four NetNewsWire article themes, generated by DesignTokens 1.4.0 and checked in WebKit (Mac, iPhone and iPad; light and dark; large text).\n\n- **Swiss**: the system sans, a heavy ink rule above the headline.\n- **Pink Sheet**: salmon paper, a display serif for headlines, a clean sans for text.\n- **Dismal Scientist**: serif headlines and text, a red title rule and a two-line drop cap.\n- **Legacy Accessible**: plain, light only, a colour-blind-aware palette.\n\nDownload a zip, unzip it and double-click the .nnwtheme folder."
+        }
+      ]
+    },
+    {
+      "id": "com.atomicink.netnewswire.theme.lucid-reader",
+      "name": "Lucid Reader",
+      "creator_name": "atomicink",
+      "creator_url": "https://github.com/atomicink",
+      "author_github_url": "https://github.com/atomicink",
+      "repository": "atomicink/lucid-reader",
+      "repository_url": "https://github.com/atomicink/lucid-reader",
+      "description": "A clean NetNewsWire theme.",
+      "stars": 0,
+      "release": "v2.0.0",
+      "released_at": "2026-08-07T04:57:26Z",
+      "asset_name": "Lucid.Reader.nnwtheme.zip",
+      "asset_url": "https://github.com/atomicink/lucid-reader/releases/download/v2.0.0/Lucid.Reader.nnwtheme.zip",
+      "downloads": 523,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fatomicink%2Flucid-reader%2Freleases%2Fdownload%2Fv2.0.0%2FLucid.Reader.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/atomicink/lucid-reader/main/screenshots/lucid-reader-preview.png",
+      "release_notes": "## Lucid Reader v2.0.0\n\nLucid Reader 的首次公开发布。\n\n### 安装\n\n下载 `Lucid.Reader.nnwtheme.zip` 并解压，然后将\n`Lucid Reader.nnwtheme` 放入 NetNewsWire 的主题目录。",
       "release_history": []
     },
     {
@@ -407,13 +847,13 @@
       "repository": "joodaloop/NetNewsWire-themes",
       "repository_url": "https://github.com/joodaloop/NetNewsWire-themes",
       "description": "Inspired by Manuel's website, with a dignified serif, subtle shadows, and highlighted links.",
-      "stars": 49,
+      "stars": 52,
       "release": "1.0.0",
       "released_at": "2024-05-19T13:18:35Z",
       "asset_name": "Manu.nnwtheme.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.0.0/Manu.nnwtheme.zip",
-      "downloads": 1304,
-      "downloads_last_7_days": 227,
+      "downloads": 2018,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.0.0%2FManu.nnwtheme.zip",
       "screenshot_url": "https://github.com/joodaloop/NetNewsWire-themes/raw/main/images/manu-light.png",
       "release_notes": null,
@@ -449,33 +889,25 @@
       ]
     },
     {
-      "id": "com.tw93.themes.miaoyan",
-      "name": "MiaoYan",
-      "creator_name": "Tw93",
-      "creator_url": "https://tw93.fun/",
-      "author_github_url": "https://github.com/tw93",
-      "repository": "tw93/MiaoYan-NetNewsWire-Theme",
-      "repository_url": "https://github.com/tw93/MiaoYan-NetNewsWire-Theme",
-      "description": "A clean and elegant NetNewsWire theme optimized for Chinese reading.",
-      "stars": 118,
-      "release": "V1.1.1",
-      "released_at": "2025-11-23T01:56:20Z",
-      "asset_name": "MiaoYan.nnwtheme.zip",
-      "asset_url": "https://github.com/tw93/MiaoYan-NetNewsWire-Theme/releases/download/V1.1.1/MiaoYan.nnwtheme.zip",
-      "downloads": 748,
-      "downloads_last_7_days": 137,
-      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ftw93%2FMiaoYan-NetNewsWire-Theme%2Freleases%2Fdownload%2FV1.1.1%2FMiaoYan.nnwtheme.zip",
-      "screenshot_url": "https://cdn.tw93.fun/pic/DnMetl.png",
-      "release_notes": null,
-      "release_history": [
-        {
-          "release": "V1.0.1",
-          "released_at": "2025-11-02T12:16:49Z",
-          "asset_name": "MiaoYan.nnwtheme.zip",
-          "asset_url": "https://github.com/tw93/MiaoYan-NetNewsWire-Theme/releases/download/V1.0.1/MiaoYan.nnwtheme.zip",
-          "release_notes": "The first version, go and play. I hope you are happy."
-        }
-      ]
+      "id": "com.robfeldmann.nnwtheme.miniwinter",
+      "name": "Miniwinter",
+      "creator_name": "Rob Feldmann",
+      "creator_url": "https://robfeldmann.com",
+      "author_github_url": "https://github.com/robfeldmann",
+      "repository": "robfeldmann/nnwtheme-miniwinter",
+      "repository_url": "https://github.com/robfeldmann/nnwtheme-miniwinter",
+      "description": "A community NetNewsWire theme.",
+      "stars": 0,
+      "release": "v1.0.0",
+      "released_at": "2026-11-13T18:23:53Z",
+      "asset_name": "Miniwinter.nnwtheme.zip",
+      "asset_url": "https://github.com/robfeldmann/nnwtheme-miniwinter/releases/download/v1.0.0/Miniwinter.nnwtheme.zip",
+      "downloads": 206,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Frobfeldmann%2Fnnwtheme-miniwinter%2Freleases%2Fdownload%2Fv1.0.0%2FMiniwinter.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/robfeldmann/nnwtheme-miniwinter/main/screenshots/theme-preview.png",
+      "release_notes": "Theme release v1.0.0.",
+      "release_history": []
     },
     {
       "id": "com.lkhrs.themes.minutes",
@@ -496,6 +928,141 @@
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Flkhrs%2Fnnw-minutes%2Farchive%2Frefs%2Ftags%2F1.zip",
       "screenshot_url": "https://paiji.github.io/NetNewsWire-themes-collection/images/themes/minutes/mac-white.png",
       "release_notes": null,
+      "release_history": []
+    },
+    {
+      "id": "io.github.ewlcheng.modern",
+      "name": "Modern",
+      "creator_name": "Edward Cheng",
+      "creator_url": "https://github.com/ewlcheng",
+      "author_github_url": "https://github.com/ewlcheng",
+      "repository": "ewlcheng/modern-nnwtheme",
+      "repository_url": "https://github.com/ewlcheng/modern-nnwtheme",
+      "description": "My take on a clean theme for NNW.",
+      "stars": 1,
+      "release": "v1.0.0",
+      "released_at": "2026-10-29T07:01:58Z",
+      "asset_name": "Modern.nnwtheme.zip",
+      "asset_url": "https://github.com/ewlcheng/modern-nnwtheme/releases/download/v1.0.0/Modern.nnwtheme.zip",
+      "downloads": 264,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fewlcheng%2Fmodern-nnwtheme%2Freleases%2Fdownload%2Fv1.0.0%2FModern.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/ewlcheng/modern-nnwtheme/main/screenshots/theme-preview.png",
+      "release_notes": "Theme release v1.0.0.",
+      "release_history": []
+    },
+    {
+      "id": "com.moewah.nnwtheme.archive",
+      "name": "MoeWah",
+      "creator_name": "MoeWah",
+      "creator_url": "https://www.moewah.com/",
+      "author_github_url": "https://github.com/moewah",
+      "repository": "moewah/moewah-nnwtheme",
+      "repository_url": "https://github.com/moewah/moewah-nnwtheme",
+      "description": "一款 NetNewsWire RSS 阅读器主题，把 MoeWah 「档案纸面」风带进阅读器：等宽元数据、发丝线分区、单一强调色、直角、无阴影。跟随系统深浅色，macOS 与 iOS 都能用。",
+      "stars": 0,
+      "release": "v1.1.1",
+      "released_at": "2026-10-10T11:53:34Z",
+      "asset_name": "MoeWah.nnwtheme.zip",
+      "asset_url": "https://github.com/moewah/moewah-nnwtheme/releases/download/v1.1.1/MoeWah.nnwtheme.zip",
+      "downloads": 377,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fmoewah%2Fmoewah-nnwtheme%2Freleases%2Fdownload%2Fv1.1.1%2FMoeWah.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/moewah/moewah-nnwtheme/main/screenshots/light.webp",
+      "release_notes": "NetNewsWire 文章主题。下载后直接安装，包内随附字体许可文本。\n\niOS：用 NetNewsWire 打开下面的链接即可安装（也可以把 zip 放进「文件」后在应用内添加）：\n\nnetnewswire://theme/add?url=https://github.com/moewah/moewah-nnwtheme/releases/download/v1.1.1/MoeWah.nnwtheme.zip\n\nmacOS：解压后双击 MoeWah.nnwtheme，或在应用的设置里把 Article Theme 选成 MoeWah。\n\n固定指向最新版的地址，适合长期引用：\n\nhttps://github.com/moewah/moewah-nnwtheme/releases/latest/download/MoeWah.nnwtheme.zip",
+      "release_history": [
+        {
+          "release": "v1.1.0",
+          "released_at": "2026-10-09T12:40:08Z",
+          "asset_name": "MoeWah.nnwtheme.zip",
+          "asset_url": "https://github.com/moewah/moewah-nnwtheme/releases/download/v1.1.0/MoeWah.nnwtheme.zip",
+          "release_notes": "NetNewsWire 文章主题。下载后直接安装，包内随附字体许可文本。\n\niOS：用 NetNewsWire 打开下面的链接即可安装（也可以把 zip 放进「文件」后在应用内添加）：\n\nnetnewswire://theme/add?url=https://github.com/moewah/moewah-nnwtheme/releases/download/v1.1.0/MoeWah.nnwtheme.zip\n\nmacOS：解压后双击 MoeWah.nnwtheme，或在应用的设置里把 Article Theme 选成 MoeWah。\n\n固定指向最新版的地址，适合长期引用：\n\nhttps://github.com/moewah/moewah-nnwtheme/releases/latest/download/MoeWah.nnwtheme.zip"
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-10-08T16:42:55Z",
+          "asset_name": "MoeWah.nnwtheme.zip",
+          "asset_url": "https://github.com/moewah/moewah-nnwtheme/releases/download/v1.0.0/MoeWah.nnwtheme.zip",
+          "release_notes": "NetNewsWire 文章主题。下载后直接安装，包内随附字体许可文本。\n\niOS：用 NetNewsWire 打开下面的链接即可安装（也可以把 zip 放进「文件」后在应用内添加）：\n\nnetnewswire://theme/add?url=https://github.com/moewah/moewah-nnwtheme/releases/download/v1.0.0/MoeWah.nnwtheme.zip\n\nmacOS：解压后双击 MoeWah.nnwtheme，或在应用的设置里把 Article Theme 选成 MoeWah。\n\n固定指向最新版的地址，适合长期引用：\n\nhttps://github.com/moewah/moewah-nnwtheme/releases/latest/download/MoeWah.nnwtheme.zip"
+        }
+      ]
+    },
+    {
+      "id": "net.chrislockard.netnewswire.themes.NewYorkNightside",
+      "name": "New York Nightside",
+      "creator_name": "Chris Lockard",
+      "creator_url": "https://www.chrislockard.net/",
+      "author_github_url": "https://github.com/chrislockard",
+      "repository": "chrislockard/NewYorkNightside",
+      "repository_url": "https://github.com/chrislockard/NewYorkNightside",
+      "description": "New York Nightside: a NetNewsWire theme",
+      "stars": 1,
+      "release": "v6",
+      "released_at": "2026-11-21T03:46:03Z",
+      "asset_name": "NewYorkNightside.nnwtheme.zip",
+      "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v6/NewYorkNightside.nnwtheme.zip",
+      "downloads": 588,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fchrislockard%2FNewYorkNightside%2Freleases%2Fdownload%2Fv6%2FNewYorkNightside.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/chrislockard/NewYorkNightside/main/docs/nyn-split.png",
+      "release_notes": "- **The reading map fades out while you read.** It shows for a couple of\n  seconds when an article opens so you know it's there, fades in whenever you\n  scroll, and fades out again about a second and a half after you stop. It\n  stays visible while the pointer is over it, while you're dragging along it,\n  and while a dot has keyboard focus. You can still point at or click the\n  margin while it's hidden. To keep it on screen all the time, see the new\n  line in the README's tweak table.",
+      "release_history": [
+        {
+          "release": "v5",
+          "released_at": "2026-11-21T03:31:00Z",
+          "asset_name": "NewYorkNightside.nnwtheme.zip",
+          "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v5/NewYorkNightside.nnwtheme.zip",
+          "release_notes": "- **Reading map.** Articles two screens or longer get a hairline in the right\n  margin with a dot for each section, placed where that section falls in the\n  article. The current section's dot is red. Click a dot to jump to it, drag\n  along the rule to scrub (the drag snaps to nearby dots), or use the arrow\n  keys once a dot has focus. Hovering shows the section's name. Articles with\n  fewer than three usable headings get five depth dots, top to end. It works\n  in reading panes as narrow as 440px, widening the right margin if needed,\n  and hides on iPhone. Inspired by the map in Raisul Chowdhury's\n  [Calm](https://raisul.xyz/projects/calm) theme.\n- **Ragged-right text everywhere.** Body copy is no longer justified, so there\n  are no more wide gaps between words. Hyphenation stays on.\n- **No source-link box.** The capsule at the foot of the article is gone; it\n  sometimes showed up empty. On link posts (Daring Fireball and the like), the\n  linked article now appears as a quiet \"Link:\" line under the dateline. It's\n  hidden when a post has no outside link, even with JavaScript off."
+        },
+        {
+          "release": "v4",
+          "released_at": "2026-10-05T16:35:28Z",
+          "asset_name": "NewYorkNightside.nnwtheme.zip",
+          "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v4/NewYorkNightside.nnwtheme.zip",
+          "release_notes": "A fix for drop-cap issues found while testing v3.\n- **Drop caps show up more consistently.** Whether an article gets one now\n  depends on its total length (80 words or more), not on how long its first\n  paragraph is. Long posts that open with a short line, like many on Daring\n  Fireball and Schneier on Security, get their drop cap back.\n- **Drop caps work with more feed formats:** paragraphs nested in wrapper\n  `<div>`s (HEY World), and feeds that send plain text with no paragraph tags\n  (The Register).\n- **Editor's notes are skipped.** If a post opens with an all-italic note\n  (\"This essay originally appeared in…\"), the drop cap goes on the paragraph\n  after it.\n- **HEY World posts** now get the same justified, hyphenated text as other\n  feeds."
+        },
+        {
+          "release": "v3",
+          "released_at": "2026-10-05T16:07:41Z",
+          "asset_name": "NewYorkNightside.nnwtheme.zip",
+          "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v3/NewYorkNightside.nnwtheme.zip",
+          "release_notes": "- **Reading time.** Articles that take four minutes or more show an estimate\n  in the dateline, such as \"Oct 5, 2026 · 7 min read\". Shorter pieces and\n  untitled items don't get one.\n- **Narrow columns.** On iPhone, iPad Split View, and narrow Mac reading panes:\n  tighter side margins, a smaller headline, a tighter line height, and\n  ragged-right instead of justified text, to avoid gaps between words.\n- **Touch.** On touch screens, the feed name, byline and dateline links have\n  larger tap areas. Nothing moves visually.\n- **Increase Contrast.** When Increase Contrast is on in macOS or iOS, muted\n  text, rules and link underlines are darker in both palettes.\n- **More elements styled:** highlighted text (`mark`), keyboard keys (`kbd`),\n  definition lists, expandable `details` sections, and audio players now match\n  the theme instead of showing browser defaults.\n- **Better line breaks:** paragraphs and list items avoid ending on a single\n  short word, where the system supports it.\n- **Bare URLs** (like the links in hnrss.org items) can now wrap mid-URL, so\n  justified lines in front of them no longer stretch into huge gaps.\n- **Drop cap** is skipped when the opening paragraph is under 20 words, such\n  as the \"Article URL: …\" line in link-aggregator items.\n- Modernized the table selectors (`:matches()` → `:is()`). There is no visual change."
+        },
+        {
+          "release": "v2",
+          "released_at": "2026-08-21T13:46:18Z",
+          "asset_name": "NewYorkNightside.nnwtheme.zip",
+          "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v2/NewYorkNightside.nnwtheme.zip",
+          "release_notes": "v2:\n\n- removes the empty pill displayed on non-linkblogs\n- enlarges byline and dateline\n- adds screenshots to README"
+        },
+        {
+          "release": "v1",
+          "released_at": "2026-08-20T23:44:04Z",
+          "asset_name": "NewYorkNightside.nnwtheme.zip",
+          "asset_url": "https://github.com/chrislockard/NewYorkNightside/releases/download/v1/NewYorkNightside.nnwtheme.zip",
+          "release_notes": "Initial release of New York Nightside"
+        }
+      ]
+    },
+    {
+      "id": "local.custom.newsroom",
+      "name": "Newsroom",
+      "creator_name": "Ronnie Lutes",
+      "creator_url": "https://github.com/RonnieLutes",
+      "author_github_url": "https://github.com/RonnieLutes",
+      "repository": "RonnieLutes/Newsroom-NetNewsWire",
+      "repository_url": "https://github.com/RonnieLutes/Newsroom-NetNewsWire",
+      "description": "A news-inspired NetNewsWire theme with full-width photography, uppercase headlines, interactive photo galleries, and automatic dark mode.",
+      "stars": 1,
+      "release": "V1.2",
+      "released_at": "2026-12-03T04:19:25Z",
+      "asset_name": "Newsroom-v1.2.nnwtheme.zip",
+      "asset_url": "https://github.com/RonnieLutes/Newsroom-NetNewsWire/releases/download/V1.2/Newsroom-v1.2.nnwtheme.zip",
+      "downloads": 110,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FRonnieLutes%2FNewsroom-NetNewsWire%2Freleases%2Fdownload%2FV1.2%2FNewsroom-v1.2.nnwtheme.zip",
+      "screenshot_url": null,
+      "release_notes": "Introducing Newsroom 1.1, a clean, Apple News-inspired reading experience for NetNewsWire.\n\n- Centered, uppercase headlines\n- SF Pro typography\n- Full-width, rounded photographs\n- Interactive photo lightbox\n- Automatic light and dark modes\n- Comfortable reading layout\n- Reading time\n\n\nCreated by Ronnie Lutes.\n<img width=\"854\" height=\"591\" alt=\"Screenshot 2026-12-02 at 20 24 18\" src=\"https://github.com/user-attachments/assets/b8631774-c3c5-4ed8-a288-60350fe2387f\" />\n<img width=\"854\" height=\"591\" alt=\"Screenshot 2026-12-02 at 20 24 34\" src=\"https://github.com/user-attachments/assets/f3f13d4a-6578-4804-a230-9bd1c4971b38\" />\n[Newsroom.nnwtheme.zip](https://github.com/user-attachments/files/35778887/Newsroom.nnwtheme.zip)",
       "release_history": []
     },
     {
@@ -528,6 +1095,465 @@
       ]
     },
     {
+      "id": "com.jpEnterprises.pink-sheet",
+      "name": "Pink Sheet",
+      "creator_name": "Justin Purnell",
+      "creator_url": "https://justinpurnell.com",
+      "author_github_url": "https://github.com/jpurnell",
+      "repository": "jpurnell/netnewswire-themes",
+      "repository_url": "https://github.com/jpurnell/netnewswire-themes",
+      "description": "Salmon paper, a display serif for headlines and a clean sans for text, blue links and a warm dark mode. Uses Financier Display and Metric where installed, New York and the system sans otherwise.",
+      "stars": 0,
+      "release": "v1.4.1",
+      "released_at": "2026-12-23T23:02:01Z",
+      "asset_name": "Pink.Sheet.nnwtheme.zip",
+      "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.1/Pink.Sheet.nnwtheme.zip",
+      "downloads": 30,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fjpurnell%2Fnetnewswire-themes%2Freleases%2Fdownload%2Fv1.4.1%2FPink.Sheet.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/jpurnell/netnewswire-themes/refs/tags/v1.4.1/screenshots/pink-sheet.png",
+      "release_notes": "Video players fill the column exactly: the stylesheet removes WebKit's default 2px iframe border, which made a full-width YouTube player run past the right edge with a light frame. Built from DesignTokens 1.4.1.",
+      "release_history": [
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-12-23T21:53:22Z",
+          "asset_name": "Pink.Sheet.nnwtheme.zip",
+          "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.0/Pink.Sheet.nnwtheme.zip",
+          "release_notes": "Four NetNewsWire article themes, generated by DesignTokens 1.4.0 and checked in WebKit (Mac, iPhone and iPad; light and dark; large text).\n\n- **Swiss**: the system sans, a heavy ink rule above the headline.\n- **Pink Sheet**: salmon paper, a display serif for headlines, a clean sans for text.\n- **Dismal Scientist**: serif headlines and text, a red title rule and a two-line drop cap.\n- **Legacy Accessible**: plain, light only, a colour-blind-aware palette.\n\nDownload a zip, unzip it and double-click the .nnwtheme folder."
+        }
+      ]
+    },
+    {
+      "id": "com.fishyo.netnewswire.theme.pocketread",
+      "name": "PocketRead",
+      "creator_name": "fishyo",
+      "creator_url": "https://github.com/fishyo/pocketread-nnw-theme",
+      "author_github_url": "https://github.com/fishyo",
+      "repository": "fishyo/pocketread-nnw-theme",
+      "repository_url": "https://github.com/fishyo/pocketread-nnw-theme",
+      "description": "A clean, compact CJK & English reading theme for NetNewsWire.",
+      "stars": 0,
+      "release": "v1.1.0",
+      "released_at": "2026-12-07T00:54:21Z",
+      "asset_name": "PocketRead.nnwtheme.zip",
+      "asset_url": "https://github.com/fishyo/pocketread-nnw-theme/releases/download/v1.1.0/PocketRead.nnwtheme.zip",
+      "downloads": 168,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Fdownload%2Fv1.1.0%2FPocketRead.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/fishyo/pocketread-nnw-theme/main/screenshots/theme-preview.png",
+      "release_notes": "Align PocketRead light and dark surfaces with the native iOS navigation bar, redesign showcase pages, and update one-click install links to always track latest.\n\n- **Pure White & True Black alignment**: Light mode `#FFFFFF` (with `#F5F5F7` code blocks and `#EBEBED` footnote pills) and OLED dark mode `#000000` eliminate the seam below the iOS navigation bar.\n- **Redesigned showcase & README**: Shared `assets/showcase.css`, refreshed 1280x800 dual-phone preview banner, and `releases/latest/download/PocketRead.nnwtheme.zip` install links.\n- **Upgrade**: Re-import in NetNewsWire and choose **Overwrite** to update to v1.1.",
+      "release_history": [
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-11-22T10:46:02Z",
+          "asset_name": "PocketRead.nnwtheme.zip",
+          "asset_url": "https://github.com/fishyo/pocketread-nnw-theme/releases/download/v1.0.0/PocketRead.nnwtheme.zip",
+          "release_notes": "Initial public release of PocketRead, a clean and compact CJK & English reading theme for NetNewsWire.\n\n- Flush-left paragraphs (`0.35em` CJK / `0.48em` English), `1.64` line-height\n- `1.07x` dynamic font scale (~18.2px default), `22px` horizontal padding\n- Semibold `600` bold weight for cleaner emphasis\n- Warm paper (`#FAF8F4`) & dark (`#0B0B0D`) modes with inline dark-color cleanup\n- Lightweight cleanup for empty paragraphs and extra `<br>` tags in CJK feeds"
+        }
+      ]
+    },
+    {
+      "id": "com.fishyo.netnewswire.theme.pocketread.paper",
+      "name": "PocketRead Paper",
+      "creator_name": "fishyo",
+      "creator_url": "https://github.com/fishyo/pocketread-nnw-theme",
+      "author_github_url": "https://github.com/fishyo",
+      "repository": "fishyo/pocketread-nnw-theme",
+      "repository_url": "https://github.com/fishyo/pocketread-nnw-theme",
+      "description": "A clean, compact CJK & English reading theme for NetNewsWire.",
+      "stars": 0,
+      "release": "v1.1.0",
+      "released_at": "2026-12-07T00:54:21Z",
+      "asset_name": "PocketReadPaper.nnwtheme.zip",
+      "asset_url": "https://github.com/fishyo/pocketread-nnw-theme/releases/download/v1.1.0/PocketReadPaper.nnwtheme.zip",
+      "downloads": 81,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Fdownload%2Fv1.1.0%2FPocketReadPaper.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/fishyo/pocketread-nnw-theme/main/screenshots/theme-preview.png",
+      "release_notes": "Align PocketRead light and dark surfaces with the native iOS navigation bar, redesign showcase pages, and update one-click install links to always track latest.\n\n- **Pure White & True Black alignment**: Light mode `#FFFFFF` (with `#F5F5F7` code blocks and `#EBEBED` footnote pills) and OLED dark mode `#000000` eliminate the seam below the iOS navigation bar.\n- **Redesigned showcase & README**: Shared `assets/showcase.css`, refreshed 1280x800 dual-phone preview banner, and `releases/latest/download/PocketRead.nnwtheme.zip` install links.\n- **Upgrade**: Re-import in NetNewsWire and choose **Overwrite** to update to v1.1.",
+      "release_history": []
+    },
+    {
+      "id": "com.thebenmeadows.prayerbook",
+      "name": "Prayer Book",
+      "creator_name": "Benjamin Meadows",
+      "creator_url": "https://thebenmeadows.com/",
+      "author_github_url": "https://github.com/mdws-org",
+      "repository": "mdws-org/nnw-prayer-book",
+      "repository_url": "https://github.com/mdws-org/nnw-prayer-book",
+      "description": "Prayer Book, a NetNewsWire theme after OrthodoxPrayers.net: EB Garamond, parchment by day and vigil by night, rubric-red links",
+      "stars": 3,
+      "release": "v1.5.1",
+      "released_at": "2026-11-19T05:21:37Z",
+      "asset_name": "Prayer.Book.nnwtheme.zip",
+      "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.5.1/Prayer.Book.nnwtheme.zip",
+      "downloads": 533,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fmdws-org%2Fnnw-prayer-book%2Freleases%2Fdownload%2Fv1.5.1%2FPrayer.Book.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/mdws-org/nnw-prayer-book/main/screenshots/theme-preview.png",
+      "release_notes": "Prayer Book 1.5.1\n\n- The drop cap now appears only when an article opens like prose: the first paragraph starts on a word and runs two lines or more. A one-line opening, a byline, an italic or bold lead-in, a link, a quotation mark, a number or an emoji opens as plain text.\n- The small red first letter on one-line openings is gone.\n- With Article JavaScript turned off no article takes a drop cap.\n\nNetNewsWire does not update an installed theme. To update, add the theme again from the link in the README.",
+      "release_history": [
+        {
+          "release": "v1.5.0",
+          "released_at": "2026-11-18T14:55:25Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.5.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Prayer Book 1.5.0\n\n- Paragraphs are justified on iPhone again. The theme now sets the lines itself: it chooses the breaks for the whole paragraph, so word spaces stay even on a narrow column. Mac and iPad are set the same way.\n- The drop cap is fitted letter by letter, after the printed prayer books: the text stands close to an A or an L and clear of a W, and the rest of the opening word runs in beside the capital in small caps.\n- With Article JavaScript turned off the page looks as it did in 1.4.0.\n- Verse and other text that keeps its own line breaks, and paragraphs beside a floated picture, are left as the feed wrote them.\n\nNetNewsWire does not update an installed theme. To update, add the theme again from the link in the README."
+        },
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-11-11T03:41:38Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.4.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Prayer Book 1.4.0\n\n- NetNewsWire 7.3: a feed's own audio, video and pictures are shown, the main one above the text and the rest below it, with captions in the theme's type. Podcast episodes get a player.\n- iPhone: paragraphs are set ragged right, as orthodoxprayers.net now sets them, with slightly tighter lines and no two-letter hyphen breaks. Mac and iPad stay justified.\n- A first paragraph that opens with a quotation mark keeps the mark inside the column.\n- A first paragraph of one line keeps its red letter at text size. The dropped capital hung below such a line.\n- Captions written as a paragraph are centered like other captions.\n\nNetNewsWire does not update an installed theme. To update, add the theme again from the link in the README."
+        },
+        {
+          "release": "v1.3.0",
+          "released_at": "2026-11-06T16:29:19Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.3.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Theme release v1.3.0."
+        },
+        {
+          "release": "v1.2.0",
+          "released_at": "2026-11-01T20:12:48Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.2.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Theme release v1.2.0."
+        },
+        {
+          "release": "v1.1.0",
+          "released_at": "2026-10-06T17:00:00Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.1.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Theme release v1.1.0."
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-10-06T16:18:13Z",
+          "asset_name": "Prayer.Book.nnwtheme.zip",
+          "asset_url": "https://github.com/mdws-org/nnw-prayer-book/releases/download/v1.0.0/Prayer.Book.nnwtheme.zip",
+          "release_notes": "Theme release v1.0.0."
+        }
+      ]
+    },
+    {
+      "id": "de.jonastaedcke.themes.ringo",
+      "name": "Ringo",
+      "creator_name": "Jonas Taedcke",
+      "creator_url": "https://ringo-the.me/",
+      "author_github_url": "https://github.com/jonastaedcke",
+      "repository": "jonastaedcke/nnw-ringo",
+      "repository_url": "https://github.com/jonastaedcke/nnw-ringo",
+      "description": "A calm, focused reading theme for NetNewsWire, inspired by the article design of Reeder Classic. Light and dark mode.",
+      "stars": 14,
+      "release": "v1.29.1",
+      "released_at": "2026-12-25T16:00:21Z",
+      "asset_name": "Ringo.nnwtheme.zip",
+      "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.29.1/Ringo.nnwtheme.zip",
+      "downloads": 5084,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fjonastaedcke%2Fnnw-ringo%2Freleases%2Fdownload%2Fv1.29.1%2FRingo.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/jonastaedcke/nnw-ringo/main/screenshots/theme-preview.webp",
+      "release_notes": "### Fixed\n\n* fade the article behind an open dialog instead of blurring it\n* open every footnote with its number and an arrow back up, cover the page behind it in its background color and keep its popover off its marker and from scrolling the page sideways\n* fold WordPress accordions like details boxes\n* keep symbol images in the line of their text\n* open an image in the viewer when its link leads to the same file\n* set code in code blocks at the code size, not smaller still\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.29.1)",
+      "release_history": [
+        {
+          "release": "v1.29.0",
+          "released_at": "2026-12-19T08:08:08Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.29.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show embedded X posts in dark mode when the system is dark\n\n### Fixed\n\n* end a short article's page at the window's lower edge on iOS and iPadOS\n* hide sign-up forms left without their fields\n* keep a table's caption still while the table scrolls\n* keep short table cells to one line and scroll the table instead\n* keep embedded social media posts in the text column\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.29.0)"
+        },
+        {
+          "release": "v1.28.0",
+          "released_at": "2026-12-11T19:56:10Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.28.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* blend the page into NetNewsWire's toolbars on iOS and iPadOS\n* drop pretty text wrapping, so the running text fills the column's full width, and keep a paragraph's last word off a line of its own\n\n### Fixed\n\n* match the page's colors to NetNewsWire's on every device, which makes dark mode look noticeably different\n* point a table of contents' links to the article, not the feed's home page\n* redraw the table of contents button: its three lines sit centered on the R beside it, equally thick and further apart\n* show a teaser for another article as a card like a bookmark's\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.28.0)"
+        },
+        {
+          "release": "v1.27.0",
+          "released_at": "2026-12-04T06:01:16Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.27.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* darken the page in dark mode so it glows less on OLED displays\n* head an audio enclosure's player with the episode title\n* hide the \"appeared first on\" line WordPress feeds end articles with\n* set an opening note in brackets in bold\n* set the images of a Jetpack image comparison side by side\n* show a WordPress post embedded in another at its own height\n* show loose caption text after an image as its caption\n\n### Fixed\n\n* put a quote's closing citation on a line of its own\n\n### Changed\n\n* drop three grays only increased contrast used\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.27.0)"
+        },
+        {
+          "release": "v1.26.1",
+          "released_at": "2026-11-27T13:29:26Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.26.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* keep videos in old responsive boxes in place\n* let Chinese, Japanese and Korean text fill its lines\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.26.1)"
+        },
+        {
+          "release": "v1.26.0",
+          "released_at": "2026-11-26T13:46:21Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.26.0/Ringo.nnwtheme.zip",
+          "release_notes": "> [!NOTE]\n> Long articles with lots of line breaks, such as MacRumors' deal roundups, now open about nine times faster. Ringo used to spend 6,300,000 microseconds tidying up those line breaks before you could read a single word, enough time to brew a coffee and ask yourself which NetNewsWire theme is the best. (Ringo, obviously. It just took a while to prove it.) It now needs 700,000 microseconds, which is still a lot of microseconds, but under a second.\n\n### Added\n\n* show a note with a link to the file in place of media that do not load\n\n### Fixed\n\n* hide blank divs and zero-width paragraphs between paragraphs\n* hide Substack's restack and expand buttons under images\n* open long articles with many line breaks in under a second instead of six\n* show the toggle card's chevron when the feed leaves its button empty\n\n### Documentation\n\n* add a security policy and a security.txt for the website\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.26.0)"
+        },
+        {
+          "release": "v1.25.1",
+          "released_at": "2026-11-23T20:48:21Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.25.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* show the whole video in fullscreen\n* indent a note beside the text like a quote\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.25.1)"
+        },
+        {
+          "release": "v1.25.0",
+          "released_at": "2026-11-21T23:41:28Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.25.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* give untitled articles a heading that links to their page\n* show the theme and its website in Dutch\n\n### Fixed\n\n* center the theme settings and table of contents buttons on the dateline\n* keep embedded posts within the box they are in\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.25.0)"
+        },
+        {
+          "release": "v1.24.0",
+          "released_at": "2026-11-19T07:05:26Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.24.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* let the update button open NetNewsWire directly on the Mac\n\n### Fixed\n\n* name each author once when a feed joins them with \"and\" itself\n* open footnotes whose markers link to their source\n* set a feed's aside note like a caption\n* treat the timeline's thumbnail like any other image in the article\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.24.0)"
+        },
+        {
+          "release": "v1.23.1",
+          "released_at": "2026-11-17T04:20:00Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.23.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* give links enough contrast in dark mode\n* show the language menu on code blocks with markup of their own\n\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.23.1)"
+        },
+        {
+          "release": "v1.23.0",
+          "released_at": "2026-11-14T22:22:21Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.23.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* blur the article behind the theme settings and center their title\n* draw a code block's copy button and language menu on glass\n* open an article's images larger on the Mac, with their captions\n\n### Fixed\n\n* color code blocks whose URLs the feed turned into links\n* keep WordPress gallery images off the window edges on a phone\n* number an article's headings below its title without gaps\n* open hand-written footnotes as popovers and set them apart below\n* point a heading's anchor link to the article, not the feed's home page\n* round a code block's copy button and language menu like its code\n* show the text next to a Home Assistant image as its caption\n* show where the focus is when the settings or the image viewer open\n* show WordPress galleries in rows, in the order of their images\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.23.0)"
+        },
+        {
+          "release": "v1.22.0",
+          "released_at": "2026-11-12T20:42:42Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.22.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* avoid a lone word on a paragraph's last line\n* fade footnote popovers in and out\n\n### Fixed\n\n* highlight code blocks that put each line in a box of its own\n* keep footnote return arrows from turning into emoji on iOS\n* make footnote return links easier to tap\n* show the copy button on articles without an https link\n\n\n### Install or update\n\n[Add to NetNewsWire](https://ringo-the.me/install/?v=v1.22.0)"
+        },
+        {
+          "release": "v1.21.2",
+          "released_at": "2026-11-11T17:29:36Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.21.2/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* keep the table of contents and theme settings buttons in the header ([#4](https://github.com/jonastaedcke/nnw-ringo/issues/4))\n* move the focus to the heading opened from the table of contents\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.21.2) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.21.1",
+          "released_at": "2026-11-10T21:27:24Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.21.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* keep the leaving theme settings button from scrolling the page sideways\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.21.1) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.21.0",
+          "released_at": "2026-11-10T20:38:46Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.21.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show only the headings with the three lines beside the theme logo, and jump to one with a click\n* report a problem with the theme from its settings, with the article's site already filled in\n\n### Fixed\n\n* let more tables of contents jump to their headings\n* remove a gap above the text of some articles\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.21.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.20.0",
+          "released_at": "2026-11-10T09:49:21Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.20.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show the feed's main image, video or audio above the article\n* end the article with its notes, after the feed's media\n\n### Fixed\n\n* unify the grays and tune them slightly for more harmonious reading\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.20.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.19.0",
+          "released_at": "2026-11-08T16:29:46Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.19.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* explain abbreviations in a tooltip on every device and underline them like the theme's other underlines\n\n### Fixed\n\n* color code blocks from Pygments and give them a language menu\n* link a heading to itself through a thin \"#\" instead of its text, also when it is linked through an anchor name\n* recognize footnotes and page links that use the article's own link\n* scroll to targets within the article and mark headings whose link target the feed left out\n* show admonitions from Sphinx and MkDocs sites like GitHub's alerts\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.19.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.18.0",
+          "released_at": "2026-11-06T13:23:02Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.18.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* list a byline's authors as a sentence, fold more than three and link each name to their email address\n* show footnote markers as bold numbers that join their open popover, and scroll smoothly from a note back to its marker\n* show NetNewsWire's podcast players and media enclosures at the end of the article\n* show the title's kicker at a smaller size\n\n### Fixed\n\n* drop links from images to their own file\n* hide a byline that only repeats the feed's name\n* open each footnote marker's own note instead of the first\n* open footnotes written as plain text, such as \"[1]\", as popovers and list them numbered with return links\n* show an embedded Mastodon post once and at its own height, also when it is shorter than a video\n\n### Documentation\n\n* move the website to [ringo-the.me](https://ringo-the.me/)\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.18.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.17.0",
+          "released_at": "2026-11-04T05:14:45Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.17.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* give cards and folding boxes as much room above as beside their content\n* set Ghost's call to action with an image and its button card as cards in the column, the button lighting up like a bookmark\n* show NetNewsWire's podcast players and media enclosures in the article's style, at its top in a card like a bookmark's\n\n### Fixed\n\n* drop the extra space above an article that opens with an empty site widget\n* keep images in table cells from shrinking to nothing on a phone and narrow the gaps between columns ([#3](https://github.com/jonastaedcke/nnw-ringo/issues/3))\n* underline text the way links are underlined\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.17.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.16.1",
+          "released_at": "2026-11-02T05:22:24Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.16.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* drop the empty line after an embedded post\n* keep an image with its own inline margin centered in the column\n* show an embedded Mastodon post at its full height\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.16.1) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.16.0",
+          "released_at": "2026-11-01T18:38:13Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.16.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show a GitHub bot's \"[bot]\" suffix in the byline as a label\n* underline links that lead to other sites\n\n### Fixed\n\n* center embedded X, Bluesky and Mastodon posts and extend them like other media\n* extend a video in the text like an image and round its corners\n* find the footnotes of an article without a link of its own\n* hide more icons whose drawing the sanitizer stripped\n* indent a quote in a figure like any other quote\n* keep images marked inline in the line at the size of the text\n* keep paragraphs in a table cell from widening its padding\n* leave out the line under a table's last row\n* lighten the notes at the end in dark mode instead of darkening them\n* show a bookmark card's thumbnail beside its text\n* show more feeds' image captions as captions and their images at full size\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.16.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.15.0",
+          "released_at": "2026-10-29T17:40:30Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.15.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* put a code block's language menu at the start of its header\n* set a title's lead before its first colon, dash or bracketed label above it\n* show the dateline as a relative date and switch to the full date on click\n\n### Fixed\n\n* color code blocks whose code sits in a span of its own\n* keep images blended into the page after a tap\n* leave out the empty title of a post without one\n* let screen readers announce the relative and the full date\n* recognize WordPress captions and galleries whose classes NetNewsWire moved\n* set every heading at one line height\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.15.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.14.0",
+          "released_at": "2026-10-28T17:11:11Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.14.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* send an article by email from the theme settings\n* rework the theme settings behind the R in the article header\n* dim the page behind an open footnote popover\n* set the notes at the end of an article on a darker ground\n* show a linked image's original in its place\n\n### Fixed\n\n* hide a line break that opens a paragraph inside an emphasis\n* keep an open footnote popover from scrolling the page sideways\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.14.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.13.1",
+          "released_at": "2026-10-27T21:18:57Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.13.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* keep a table in a figure in the column\n* keep links from staying highlighted after a tap on touch screens\n* keep quick taps on buttons from zooming the article on iOS\n* shorten the lines on the iPad\n* show the article on the iPad at the reader's Dynamic Type size\n* square the corners of media that nearly reach the window edges\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.13.1) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.13.0",
+          "released_at": "2026-10-26T19:45:45Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.13.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show YouTube Shorts in portrait\n\n### Fixed\n\n* run CodePen's click-to-run embeds in the article\n\n### Documentation\n\n* move the website to nnw-ringo.jonastaedcke.de\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.13.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.12.1",
+          "released_at": "2026-10-25T15:06:24Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.12.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Documentation\n\n* add an [overview page](https://jonastaedcke.github.io/nnw-ringo/) with a live preview on Mac and iPhone, the features, the latest version and answers to common questions\n* link the overview page from the README and the theme settings\n* save the README images as WebP\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.12.1) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.12.0",
+          "released_at": "2026-10-24T14:24:01Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.12.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* give the code header the code's color, set off by a line\n* blend image and video backgrounds close to the page's into the page, except while pointed at\n* hide line breaks next to blocks that are already spaced\n\n### Fixed\n\n* wrap loose text between two line breaks in paragraphs\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.12.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.11.1",
+          "released_at": "2026-10-23T19:36:21Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.11.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* color code blocks that a feed split into unstyled spans\n* limit code snippet embeds to 80% of the window height\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.11.1) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.11.0",
+          "released_at": "2026-10-23T16:55:29Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.11.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* highlight the syntax of code blocks\n* link the license and the latest release notes in the theme settings\n\n### Fixed\n\n* keep the popover below a footnote in the first paragraph\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.11.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.10.0",
+          "released_at": "2026-10-23T10:44:03Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.10.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* fold toggle cards like a details box\n* link the release notes in the theme settings\n* set alerts and callout cards off like quotes\n\n### Fixed\n\n* keep images in footnotes and list items in the column\n* keep the line breaks before and after blocks\n* space wrapped tables like the blocks around them\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.10.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.9.0",
+          "released_at": "2026-10-23T02:11:02Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.9.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* give links and buttons a hover and focus state\n* hide a horizontal rule right before a heading\n* size CodePen embeds from their src and center images in <center>\n\n### Fixed\n\n* color the settings close button like the R on the photo\n* drop the underline and bold of link text wrapped in <u> or <strong>\n* find a footnote's note by its return link when the feed drops ids\n* recognize footnote links whose scheme differs from the page's base\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.9.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.8.0",
+          "released_at": "2026-10-22T15:40:41Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.8.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* animate the theme settings in and out\n\n### Fixed\n\n* dim buttons only slightly, so filled ones keep their contrast\n* let Tab reach the theme settings' buttons and return focus on close\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.8.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.7.0",
+          "released_at": "2026-10-22T12:39:19Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.7.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* add theme settings with an update check\n* open footnotes of common providers as popovers\n* scale the text up on the iPad\n\n### Fixed\n\n* give footnote markers one size and seat and keep footnote popovers clear of the window edges\n* hide line breaks before and after blocks\n* hide the external link when the article has none\n* hide WordPress's teasers for other articles\n* inset Ghost galleries from the window edges\n* keep details boxes in the column\n* keep nested, borderless and code tables plain\n* keep the proportions of images sized by inline style or automatic sizes\n* keep WordPress emoji images in the line\n* never synthesize bold or italic\n* show video embeds from unknown hosts at 16:9 and keep the height of other embeds\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.7.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.6.0",
+          "released_at": "2026-10-21T04:27:15Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.6.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* show the dateline in the browser language\n\n### Fixed\n\n* stop articles with wide images from scrolling sideways\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.6.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.5.0",
+          "released_at": "2026-10-21T03:15:16Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.5.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* add a copy button to code blocks\n\n### Fixed\n\n* restyle footnote popovers and markers\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.5.0) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.4.2",
+          "released_at": "2026-10-20T12:02:09Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.4.2/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* crop the feed icon to a square and color only the header links\n* draw horizontal rules in the code surface color\n* extend a details box like a figure and keep its media in it\n* hide line breaks between list items\n* quote the feed name in the icon's alt text and space the icon from the dateline\n* show the code surface color behind media until it loads\n\n\n### Install or update\n\n[Add to NetNewsWire](https://jonastaedcke.github.io/nnw-ringo/install/?v=v1.4.2) · [NetNewsWire Theme Marketplace](https://dave-atx.github.io/nnw-theme-marketplace/#dejonastaedckethemesringo)"
+        },
+        {
+          "release": "v1.4.1",
+          "released_at": "2026-10-20T04:03:26Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.4.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* give embedded iframes a 16:9 height ([#2](https://github.com/jonastaedcke/nnw-ringo/issues/2))\n* hide a heading that repeats the article title at the start of the body\n* hide padding paragraphs that hold only empty inline elements\n* keep linked bylines in the accent color ([#1](https://github.com/jonastaedcke/nnw-ringo/issues/1))\n* remove the outer margins of blocks inside captions\n* round the corners of floated media\n* start the first block of nested article bodies flush with the header\n* use the feed title as the icon's alt text ([#1](https://github.com/jonastaedcke/nnw-ringo/issues/1))\n\n### Documentation\n\n* license the theme under Apache-2.0\n* show Ringo on Mac and iPhone in light and dark mode in the README"
+        },
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-10-19T10:54:29Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.4.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* hide empty padding paragraphs\n* round extended media corners while the window leaves room\n\n### Fixed\n\n* lay out queer.de image boxes and drop duplicate enclosure thumbnails\n\n### Documentation\n\n* explain why Article JavaScript helps"
+        },
+        {
+          "release": "v1.3.0",
+          "released_at": "2026-10-19T03:32:56Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.3.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* add increased contrast palette for light and dark mode\n\n### Fixed\n\n* float media with sanitized WordPress alignment classes\n\n### Documentation\n\n* add light and dark README previews\n* update highlights and note AI-assisted development"
+        },
+        {
+          "release": "v1.2.0",
+          "released_at": "2026-10-18T16:37:17Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.2.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* lay out Ghost and WordPress galleries, bookmark cards and portrait videos\n\n### Fixed\n\n* let text wrap around floated images\n* round embeds without a border and keep enclosures in the column"
+        },
+        {
+          "release": "v1.1.1",
+          "released_at": "2026-10-17T12:08:57Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.1.1/Ringo.nnwtheme.zip",
+          "release_notes": "### Fixed\n\n* extend WordPress caption boxes like figures"
+        },
+        {
+          "release": "v1.1.0",
+          "released_at": "2026-10-16T16:56:19Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.1.0/Ringo.nnwtheme.zip",
+          "release_notes": "### Added\n\n* generate design tokens with Style Dictionary\n* scale type and spacing from base tokens\n* show the feed icon in the article header\n\n### Fixed\n\n* meet WCAG AA text contrast in light and dark mode\n\n### Documentation\n\n* list the theme's highlights in the README"
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-10-15T19:23:47Z",
+          "asset_name": "Ringo.nnwtheme.zip",
+          "asset_url": "https://github.com/jonastaedcke/nnw-ringo/releases/download/v1.0.0/Ringo.nnwtheme.zip",
+          "release_notes": "Theme release v1.0.0."
+        }
+      ]
+    },
+    {
       "id": "com.joodaloop.themes.royal",
       "name": "Royal",
       "creator_name": "Judah",
@@ -536,13 +1562,13 @@
       "repository": "joodaloop/NetNewsWire-themes",
       "repository_url": "https://github.com/joodaloop/NetNewsWire-themes",
       "description": "System serif type, red underlines, and justified text.",
-      "stars": 49,
+      "stars": 52,
       "release": "1.0.0",
       "released_at": "2024-05-19T13:18:35Z",
       "asset_name": "Royal.nnwtheme.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.0.0/Royal.nnwtheme.zip",
-      "downloads": 862,
-      "downloads_last_7_days": 138,
+      "downloads": 1408,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.0.0%2FRoyal.nnwtheme.zip",
       "screenshot_url": "https://github.com/joodaloop/NetNewsWire-themes/raw/main/images/royal-light.png",
       "release_notes": null,
@@ -562,8 +1588,8 @@
       "released_at": "2024-05-19T15:21:34Z",
       "asset_name": "serif-gazette.nnwtheme.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.1.0/serif-gazette.nnwtheme.zip",
-      "downloads": 500,
-      "downloads_last_7_days": 146,
+      "downloads": 1007,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.1.0%2Fserif-gazette.nnwtheme.zip",
       "screenshot_url": "https://paiji.github.io/NetNewsWire-themes-collection/images/themes/serif-gazette/mac-white.png",
       "release_notes": null,
@@ -578,17 +1604,118 @@
       "repository": "joodaloop/NetNewsWire-themes",
       "repository_url": "https://github.com/joodaloop/NetNewsWire-themes",
       "description": "Monochrome sections, Avenir, and thick outlines.",
-      "stars": 49,
+      "stars": 52,
       "release": "1.0.0",
       "released_at": "2024-05-19T13:18:35Z",
       "asset_name": "Slab.nnwtheme.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.0.0/Slab.nnwtheme.zip",
-      "downloads": 783,
-      "downloads_last_7_days": 174,
+      "downloads": 1309,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.0.0%2FSlab.nnwtheme.zip",
       "screenshot_url": "https://github.com/joodaloop/NetNewsWire-themes/raw/main/images/slab-light.png",
       "release_notes": null,
       "release_history": []
+    },
+    {
+      "id": "io.github.na2rboy.soft-paper-reader",
+      "name": "Soft Paper Reader",
+      "creator_name": "na2rboy",
+      "creator_url": "https://github.com/na2rboy",
+      "author_github_url": "https://github.com/na2rboy",
+      "repository": "na2rboy/soft-paper-reader",
+      "repository_url": "https://github.com/na2rboy/soft-paper-reader",
+      "description": "A calm reading theme for NetNewsWire.",
+      "stars": 0,
+      "release": "v1.2.0",
+      "released_at": "2026-12-19T14:39:27Z",
+      "asset_name": "Soft.Paper.Reader.nnwtheme.zip",
+      "asset_url": "https://github.com/na2rboy/soft-paper-reader/releases/download/v1.2.0/Soft.Paper.Reader.nnwtheme.zip",
+      "downloads": 101,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fna2rboy%2Fsoft-paper-reader%2Freleases%2Fdownload%2Fv1.2.0%2FSoft.Paper.Reader.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/na2rboy/soft-paper-reader/main/screenshots/theme-preview.png",
+      "release_notes": "- Embedded videos from YouTube, Vimeo and similar sites fill the column at 16:9 instead of shrinking to a thin strip. Other embeds, such as charts, keep the height the site gave them.\n- Notes, tips and warnings, written as GitHub-style alerts or as docs-site boxes, show a colored bar and a bold title: blue note, green tip, lavender important, gold warning, rose caution. The titles stay readable in light and dark mode.\n- Finder's Get Info shows version 1.2.0.",
+      "release_history": [
+        {
+          "release": "v1.1.1",
+          "released_at": "2026-12-12T20:08:15Z",
+          "asset_name": "Soft.Paper.Reader.nnwtheme.zip",
+          "asset_url": "https://github.com/na2rboy/soft-paper-reader/releases/download/v1.1.1/Soft.Paper.Reader.nnwtheme.zip",
+          "release_notes": "- Code boxes keep long lines whole but never hide them: a soft shadow marks an edge with more text beyond it, and on the Mac a slim scrollbar stays visible.\n- Finder's Get Info shows version 1.1.1."
+        },
+        {
+          "release": "v1.1.0",
+          "released_at": "2026-12-12T19:20:57Z",
+          "asset_name": "Soft.Paper.Reader.nnwtheme.zip",
+          "asset_url": "https://github.com/na2rboy/soft-paper-reader/releases/download/v1.1.0/Soft.Paper.Reader.nnwtheme.zip",
+          "release_notes": "Brings Soft Paper Reader up to current NetNewsWire theme guidance.\n\n- NetNewsWire 7.3 and later: an article's main image, audio or video appears above the text, and its other attached media after it.\n- Footnotes open as popovers for WordPress's own footnotes and the Modern Footnotes plugin, and for Substack and WordPress footnotes synced through FreshRSS. Footnote numbers are small pills that stay with their word.\n- WordPress: wide images and captions stay in the column, aligned images sit beside their text, galleries are rows of tiles.\n- Substack and Ghost: embedded posts and link previews show as cards; web-only buttons and subscribe forms are hidden; Ghost galleries are tiles.\n- Untitled posts, such as Mastodon posts, show the date in place of a title.\n- Finder's Get Info shows the version and copyright."
+        },
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-10-20T17:13:11Z",
+          "asset_name": "Soft.Paper.Reader.nnwtheme.zip",
+          "asset_url": "https://github.com/na2rboy/soft-paper-reader/releases/download/v1.0.0/Soft.Paper.Reader.nnwtheme.zip",
+          "release_notes": "First release of Soft Paper Reader, a NetNewsWire theme with Soft Paper's colors. Unzip and double-click Soft Paper Reader.nnwtheme to install."
+        }
+      ]
+    },
+    {
+      "id": "com.kicking-cans.nnwthemes.sunset",
+      "name": "Sunset",
+      "creator_name": "Grant Brinkman",
+      "creator_url": "https://kicking-cans.com",
+      "author_github_url": "https://github.com/DutchMex",
+      "repository": "DutchMex/Net-News-Wire-Custom-Themes",
+      "repository_url": "https://github.com/DutchMex/Net-News-Wire-Custom-Themes",
+      "description": "This is the home for my personal edition of the Net News Wire themes.",
+      "stars": 0,
+      "release": "v2",
+      "released_at": "2026-11-25T18:35:49Z",
+      "asset_name": "sunset.nnwtheme.zip",
+      "asset_url": "https://github.com/DutchMex/Net-News-Wire-Custom-Themes/releases/download/v2/sunset.nnwtheme.zip",
+      "downloads": 446,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FDutchMex%2FNet-News-Wire-Custom-Themes%2Freleases%2Fdownload%2Fv2%2Fsunset.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/DutchMex/Net-News-Wire-Custom-Themes/main/images/theme-preview.png",
+      "release_notes": "**Full Changelog**: https://github.com/DutchMex/Net-News-Wire-Custom-Themes/compare/v1.0.0...v2",
+      "release_history": [
+        {
+          "release": "v1.0.0",
+          "released_at": "2026-10-01T19:56:00Z",
+          "asset_name": "sunset.nnwtheme.zip",
+          "asset_url": "https://github.com/DutchMex/Net-News-Wire-Custom-Themes/releases/download/v1.0.0/sunset.nnwtheme.zip",
+          "release_notes": "# First Release (for real this time)\n\nFixed font licensing, and naming conventions."
+        }
+      ]
+    },
+    {
+      "id": "com.jpEnterprises.swiss",
+      "name": "Swiss",
+      "creator_name": "Justin Purnell",
+      "creator_url": "https://justinpurnell.com",
+      "author_github_url": "https://github.com/jpurnell",
+      "repository": "jpurnell/netnewswire-themes",
+      "repository_url": "https://github.com/jpurnell/netnewswire-themes",
+      "description": "Swiss-style reading: the system sans, a heavy ink rule above the headline, hairlines between header, body and footer, and a measured column. Light and dark.",
+      "stars": 0,
+      "release": "v1.4.1",
+      "released_at": "2026-12-23T23:02:01Z",
+      "asset_name": "Swiss.nnwtheme.zip",
+      "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.1/Swiss.nnwtheme.zip",
+      "downloads": 34,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fjpurnell%2Fnetnewswire-themes%2Freleases%2Fdownload%2Fv1.4.1%2FSwiss.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/jpurnell/netnewswire-themes/refs/tags/v1.4.1/screenshots/swiss.png",
+      "release_notes": "Video players fill the column exactly: the stylesheet removes WebKit's default 2px iframe border, which made a full-width YouTube player run past the right edge with a light frame. Built from DesignTokens 1.4.1.",
+      "release_history": [
+        {
+          "release": "v1.4.0",
+          "released_at": "2026-12-23T21:53:22Z",
+          "asset_name": "Swiss.nnwtheme.zip",
+          "asset_url": "https://github.com/jpurnell/netnewswire-themes/releases/download/v1.4.0/Swiss.nnwtheme.zip",
+          "release_notes": "Four NetNewsWire article themes, generated by DesignTokens 1.4.0 and checked in WebKit (Mac, iPhone and iPad; light and dark; large text).\n\n- **Swiss**: the system sans, a heavy ink rule above the headline.\n- **Pink Sheet**: salmon paper, a display serif for headlines, a clean sans for text.\n- **Dismal Scientist**: serif headlines and text, a red title rule and a two-line drop cap.\n- **Legacy Accessible**: plain, light only, a colour-blind-aware palette.\n\nDownload a zip, unzip it and double-click the .nnwtheme folder."
+        }
+      ]
     },
     {
       "id": "com.mynameisstuart.themes.system-ui",
@@ -599,16 +1726,37 @@
       "repository": "joodaloop/NetNewsWire-themes",
       "repository_url": "https://github.com/joodaloop/NetNewsWire-themes",
       "description": "A modern macOS feel with SF Pro, blue links, and crisp font weights.",
-      "stars": 49,
+      "stars": 52,
       "release": "1.0.0",
       "released_at": "2024-05-19T13:18:35Z",
       "asset_name": "system-ui.nnwtheme.zip",
       "asset_url": "https://github.com/PaiJi/NetNewsWire-themes-collection/releases/download/1.0.0/system-ui.nnwtheme.zip",
-      "downloads": 2045,
-      "downloads_last_7_days": 412,
+      "downloads": 3159,
+      "downloads_last_7_days": null,
       "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2FPaiJi%2FNetNewsWire-themes-collection%2Freleases%2Fdownload%2F1.0.0%2Fsystem-ui.nnwtheme.zip",
       "screenshot_url": "https://github.com/joodaloop/NetNewsWire-themes/raw/main/images/system-ui-lght.png",
       "release_notes": null,
+      "release_history": []
+    },
+    {
+      "id": "com.garrill.themes.tempora",
+      "name": "Tempora",
+      "creator_name": "Jonny",
+      "creator_url": "https://jonnygarrill.com/",
+      "author_github_url": "https://github.com/garrill",
+      "repository": "garrill/Tempora",
+      "repository_url": "https://github.com/garrill/Tempora",
+      "description": "NetNewsWire Theme",
+      "stars": 1,
+      "release": "v1.0.0",
+      "released_at": "2026-11-18T21:58:26Z",
+      "asset_name": "Tempora.nnwtheme.zip",
+      "asset_url": "https://github.com/garrill/Tempora/releases/download/v1.0.0/Tempora.nnwtheme.zip",
+      "downloads": 153,
+      "downloads_last_7_days": null,
+      "install_url": "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Fgarrill%2FTempora%2Freleases%2Fdownload%2Fv1.0.0%2FTempora.nnwtheme.zip",
+      "screenshot_url": "https://raw.githubusercontent.com/garrill/Tempora/main/docs/screenshot-light.png",
+      "release_notes": "Initial release",
       "release_history": []
     }
   ]

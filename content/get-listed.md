@@ -16,6 +16,7 @@ New to theme authoring? Start with the [NetNewsWire theme template](https://gith
 3. Publish a non-draft, non-prerelease GitHub release.
 4. Attach a ZIP named `Something.nnwtheme.zip` to the release. GitHub’s automatic “Source code” archives don't count.
 5. Put a valid `.nnwtheme` package in that ZIP.
+6. Keep the ZIP at 10 MB or less. NetNewsWire won't download a larger theme, so the marketplace doesn't list one. Leave font files out: a theme can't load its own files, so they only add size.
 
 The package must contain these exact filenames:
 
