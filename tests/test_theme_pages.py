@@ -43,6 +43,8 @@ class ThemePageTests(unittest.TestCase):
             theme(base, "org.example.one.default", "Default"),
             theme(base, "org.example.two.default", "Default"),
             theme(base, "org.example.symbols", "<script>"),
+            theme(base, "org.example.quiet.one", "Quiet Reader"),
+            theme(base, "org.example.quiet.two", "quiet-reader"),
         ]
         cls.directory = tempfile.TemporaryDirectory()
         cls.public = Path(cls.directory.name) / "public"
@@ -60,6 +62,16 @@ class ThemePageTests(unittest.TestCase):
         for slug in ("ringo", "org.example.one.default", "org.example.two.default", "script"):
             with self.subTest(slug=slug):
                 self.assertTrue((self.public / "themes" / slug / "index.html").is_file())
+
+    def test_names_that_make_the_same_slug_keep_separate_pages(self) -> None:
+        for slug, name in (
+            ("org.example.quiet.one", "Quiet Reader"),
+            ("org.example.quiet.two", "quiet-reader"),
+        ):
+            with self.subTest(slug=slug):
+                self.assertIn(f"<h1>{name}</h1>", self.page(slug))
+                self.assertIn(f"/themes/{slug}/>{name}</a></h3>", self.home)
+        self.assertFalse((self.public / "themes" / "quiet-reader").exists())
 
     def test_describes_the_theme_for_search(self) -> None:
         head = HeadParser(self.page("ringo"))

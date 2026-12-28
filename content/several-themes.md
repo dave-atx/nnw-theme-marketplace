@@ -5,7 +5,7 @@ description: "Give each theme in a multi-theme repository its own description an
 
 Most themes should live in a repository of their own. The [usual listing rules]({{< relref "get-listed.md" >}}) need no extra files, and each theme gets its own stars, description, and screenshot from its repository.
 
-Sometimes themes belong together. They might be variants built from one stylesheet, or a set that's always released as a group. The marketplace lists every valid `*.nnwtheme.zip` attached to a repository's latest stable release, so a single release can already list several themes. Each one gets its own page and download count, joined by its `ThemeIdentifier`.
+Sometimes themes belong together. They might be variants built from one stylesheet, or a set that's always released as a group. The marketplace lists every valid `*.nnwtheme.zip` attached to a repository's latest stable release, so a single release can already list several themes. Put each theme in its own ZIP, with its own `ThemeIdentifier`. Each one then gets its own page and download count.
 
 What they share by default is the repository's description and screenshot, so the cards look the same apart from their names. To give each theme its own card, add an `nnw-marketplace.toml` file to the repository root.
 

@@ -15,19 +15,26 @@ New to theme authoring? Start with the [NetNewsWire theme template](https://gith
 2. Add the GitHub topic `netnewswire-theme` or `netnewswire`.
 3. Publish a non-draft, non-prerelease GitHub release.
 4. Attach a ZIP named `Something.nnwtheme.zip` to the release. GitHub’s automatic “Source code” archives don't count.
-5. Put a valid `.nnwtheme` package in that ZIP.
+5. Put one valid `.nnwtheme` package in that ZIP. NetNewsWire installs only one theme from a ZIP, so give each theme its own.
 6. Keep the ZIP at 10 MB or less. NetNewsWire won't download a larger theme, so the marketplace doesn't list one. Leave font files out: a theme can't load its own files, so they only add size.
 
-The package must contain these exact filenames:
+The package is a folder that must contain these exact filenames, except the one marked optional:
 
 ```text
 Something.nnwtheme/
 ├── Info.plist
 ├── stylesheet.css
-└── template.html
+├── template.html
+└── template7.3.html   (optional)
 ```
 
-`Info.plist` must provide `ThemeIdentifier`, `Name`, `CreatorHomePage`, `CreatorName`, and an integer `Version`. Keep `ThemeIdentifier` stable across releases: the marketplace uses it to join download counts across every version of the same theme.
+NetNewsWire 7.3 and later use `template7.3.html` instead of `template.html` when a theme has one. That's the place for the `[[primary_media]]` and `[[enclosures]]` tags, which older versions show as text. NetNewsWire's [Themes technote](https://github.com/Ranchero-Software/NetNewsWire/blob/main/Technotes/Themes.md) covers both.
+
+`Info.plist` must provide `ThemeIdentifier`, `Name`, `CreatorHomePage`, `CreatorName`, and an integer `Version`. Keep `ThemeIdentifier` stable across releases: the marketplace uses it to join download counts across every version of the same theme. It must also be unique: if two themes share one, only the first is listed.
+
+Give the folder the same name as `Name`. NetNewsWire 7.5 shows `Name` in its list of themes, while earlier versions and the install prompt show the folder's name.
+
+`Info.plist` can also set `grayscaleIcon`, which makes the feed icon gray in NetNewsWire 7.3 and later. It has to be `<true/>` or `<false/>`. NetNewsWire can't load a theme that sets it to anything else, so the marketplace doesn't list one.
 
 ## What appears on a card
 

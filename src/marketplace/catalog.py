@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import io
 import json
 import os
 import plistlib
@@ -44,6 +45,10 @@ MAX_ASSET_BYTES = 25 * 1024 * 1024
 # higher so that such a release still counts toward a theme's lifetime downloads.
 MAX_INSTALL_BYTES = 10_000_000
 TOO_LARGE_TO_INSTALL = "is larger than 10 MB, the most NetNewsWire will download"
+NO_THEME_FOLDER = "has no .nnwtheme folder, so NetNewsWire can't install it"
+SEVERAL_THEME_FOLDERS = (
+    "has several .nnwtheme folders, and NetNewsWire installs only one; give each theme its own ZIP"
+)
 MAX_UNCOMPRESSED_BYTES = 50 * 1024 * 1024
 RETRY_STATUSES = frozenset({500, 502, 503, 504})
 REQUEST_ATTEMPTS = 3
@@ -252,6 +257,9 @@ def _theme_metadata(raw: bytes, info_path: str) -> dict[str, Any]:
             raise CatalogError(f"{info_path}: {field} must be an integer")
         if not isinstance(value, field_type) or (isinstance(value, str) and not value.strip()):
             raise CatalogError(f"{info_path}: invalid {field}")
+    # NetNewsWire can't decode an Info.plist whose grayscaleIcon is any other type.
+    if not isinstance(metadata.get("grayscaleIcon", False), bool):
+        raise CatalogError(f"{info_path}: grayscaleIcon must be true or false")
     return metadata
 
 
@@ -272,6 +280,27 @@ def themes_in_asset(content: bytes, asset_name: str) -> list[dict[str, Any]]:
                 return themes
         except (zipfile.BadZipFile, plistlib.InvalidFileException) as error:
             raise CatalogError(f"invalid theme archive: {error}") from error
+
+
+def _install_problem(content: bytes, asset_name: str) -> str | None:
+    """Say why NetNewsWire can't install a valid package from a link, or None.
+
+    NetNewsWire limits the download's size, then installs the first folder it finds
+    whose name ends in `.nnwtheme`, matching case and skipping `__MACOSX`. These rules
+    are apart from validation so that a package that breaks one still counts toward its
+    theme's lifetime downloads.
+    """
+    if len(content) > MAX_INSTALL_BYTES:
+        return TOO_LARGE_TO_INSTALL
+    with zipfile.ZipFile(io.BytesIO(content)) as archive:
+        folders = [
+            root
+            for root in _theme_roots(archive, asset_name)
+            if root.name.endswith(".nnwtheme") and root.parts[0] != "__MACOSX"
+        ]
+    if not folders:
+        return NO_THEME_FOLDER
+    return SEVERAL_THEME_FOLDERS if len(folders) > 1 else None
 
 
 def _screenshot(github: GitHub, repository: dict[str, Any]) -> str | None:
@@ -513,8 +542,6 @@ def index_curated_item(
         release_notes = None
 
     content = github.bytes(asset_url)
-    if len(content) > MAX_INSTALL_BYTES:
-        return [], [f"{asset_name}: {TOO_LARGE_TO_INSTALL}"]
     metadata = next(
         (
             metadata
@@ -525,6 +552,8 @@ def index_curated_item(
     )
     if metadata is None:
         return [], [f"{asset_name}: no valid .nnwtheme package with identifier {entry.id}"]
+    if problem := _install_problem(content, asset_name):
+        return [], [f"{asset_name}: {problem}"]
 
     current, history = _curated_history(
         github,
@@ -629,8 +658,8 @@ def index_repository(
         ]
         if not metadata_items:
             errors.append(f"{asset['name']}: no valid .nnwtheme package found")
-        elif len(content) > MAX_INSTALL_BYTES:
-            errors.append(f"{asset['name']}: {TOO_LARGE_TO_INSTALL}")
+        elif problem := _install_problem(content, asset["name"]):
+            errors.append(f"{asset['name']}: {problem}")
         else:
             metadata_by_asset_id[asset["id"]] = metadata_items
 
@@ -888,8 +917,12 @@ def build_catalog(
 
     unique_themes: dict[str, Theme] = {}
     for theme in themes:
-        if theme.id in unique_themes:
-            print(f"Ignoring duplicate {theme.id} from {theme.repository}")
+        if listed := unique_themes.get(theme.id):
+            error = (
+                f"{theme.name} isn't listed: {listed.name} from {listed.repository} "
+                f"already uses its ThemeIdentifier, {theme.id}"
+            )
+            diagnostics.append({"repository": theme.repository, "themes": 0, "errors": [error]})
             continue
         unique_themes[theme.id] = theme
 

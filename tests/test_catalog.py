@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+import contextlib
 import io
 import json
 import plistlib
@@ -17,6 +18,8 @@ from unittest import mock
 from marketplace.catalog import (
     MAX_RELEASE_NOTES_CHARS,
     MAX_UNCOMPRESSED_BYTES,
+    NO_THEME_FOLDER,
+    SEVERAL_THEME_FOLDERS,
     TOO_LARGE_TO_INSTALL,
     CatalogAborted,
     CatalogError,
@@ -157,6 +160,17 @@ class PlistValidationTests(unittest.TestCase):
         """bool is a subclass of int, so it needs an explicit guard."""
         with self.assertRaisesRegex(CatalogError, "Version must be an integer"):
             self.parse(plist_with(Version=True))
+
+    def test_grayscale_icon_must_be_a_boolean(self) -> None:
+        """NetNewsWire can't load a theme whose grayscaleIcon is any other type."""
+        for value in (True, False):
+            self.assertEqual(self.parse(plist_with(grayscaleIcon=value))[0]["grayscaleIcon"], value)
+        for value in ("true", 1, 1.0):
+            with (
+                self.subTest(value=value),
+                self.assertRaisesRegex(CatalogError, "grayscaleIcon must be true or false"),
+            ):
+                self.parse(plist_with(grayscaleIcon=value))
 
 
 class UnreachableGitHub:
@@ -443,6 +457,42 @@ class InstallSizeTests(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn("invalid theme archive", errors[0])
         self.assertNotIn("2", asset_themes)
+
+
+class InstallFolderTests(unittest.TestCase):
+    """NetNewsWire installs the first .nnwtheme folder in a ZIP, and only that one."""
+
+    def index(self, archive: bytes) -> tuple[list[str], list[str], dict[str, list[str]]]:
+        releases = [release("v1", "2026-09-01T00:00:00Z", None, 1)]
+        archives = {"https://github.com/example/reader/v1.zip": archive}
+        asset_themes: dict[str, list[str]] = {}
+        themes, errors = index_repository(
+            HistoryGitHub(releases, archives), REPOSITORY, asset_themes
+        )
+        return [theme.id for theme in themes], errors, asset_themes
+
+    def test_skips_a_zip_without_a_theme_folder(self) -> None:
+        for prefix in ("", "Reader.NNWTheme/"):
+            with self.subTest(prefix=prefix):
+                themes, errors, asset_themes = self.index(theme_archive(prefix))
+                self.assertEqual(themes, [])
+                self.assertEqual(errors, [f"Reader.nnwtheme.zip: {NO_THEME_FOLDER}"])
+                self.assertEqual(asset_themes, {"1": ["org.example.Reader"]}, "still counted")
+
+    def test_skips_a_zip_with_several_theme_folders(self) -> None:
+        output = io.BytesIO(theme_archive())
+        with zipfile.ZipFile(output, "a") as archive:
+            archive.writestr("Other.nnwtheme/Info.plist", "")
+        themes, errors, _ = self.index(output.getvalue())
+        self.assertEqual(themes, [])
+        self.assertEqual(errors, [f"Reader.nnwtheme.zip: {SEVERAL_THEME_FOLDERS}"])
+
+    def test_allows_a_nested_folder_and_macos_metadata(self) -> None:
+        output = io.BytesIO(theme_archive("reader-1.0/Reader.nnwtheme/"))
+        with zipfile.ZipFile(output, "a") as archive:
+            archive.writestr("__MACOSX/Reader.nnwtheme/._Info.plist", "")
+        themes, errors, _ = self.index(output.getvalue())
+        self.assertEqual((themes, errors), (["org.example.Reader"], []))
 
 
 class ShrinkGuardTests(unittest.TestCase):
@@ -1014,8 +1064,14 @@ class IndexGalleriesTests(unittest.TestCase):
             ) as index_galleries_mock,
         ):
             galleries = Path(directory) / "galleries"
-            payload = build_catalog(
-                Path(directory) / "themes.json", galleries, Path(directory) / "cache.json"
-            )
+            with contextlib.redirect_stdout(io.StringIO()) as log:
+                payload = build_catalog(
+                    Path(directory) / "themes.json", galleries, Path(directory) / "cache.json"
+                )
         self.assertEqual(index_galleries_mock.call_args.args[1], galleries)
         self.assertEqual([theme["repository"] for theme in payload["themes"]], ["example/reader"])
+        self.assertIn(
+            "  example/mirror: Reader isn't listed: Reader from example/reader already uses "
+            "its ThemeIdentifier, org.example.Reader\n",
+            log.getvalue(),
+        )

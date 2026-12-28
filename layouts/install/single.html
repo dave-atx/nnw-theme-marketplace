@@ -14,12 +14,13 @@
     </main>
     {{ partial "footer.html" . }}
     <script>
-      const themes = {
+      // A Map, so that names every object has, such as "constructor", find no theme.
+      const themes = new Map([
         {{- range $index, $theme := hugo.Data.themes.themes }}{{ if $index }},{{ end }}
-        {{ $theme.id | jsonify | safeJS }}: { name: {{ $theme.name | jsonify | safeJS }}, url: {{ $theme.install_url | jsonify | safeJS }} }
+        [{{ $theme.id | jsonify | safeJS }}, { name: {{ $theme.name | jsonify | safeJS }}, url: {{ $theme.install_url | jsonify | safeJS }} }]
         {{- end }}
-      };
-      const theme = themes[new URLSearchParams(window.location.search).get("theme")];
+      ]);
+      const theme = themes.get(new URLSearchParams(window.location.search).get("theme"));
       const title = document.querySelector("[data-install-title]");
       const status = document.querySelector("[data-install-status]");
       const button = document.querySelector("[data-install-button]");

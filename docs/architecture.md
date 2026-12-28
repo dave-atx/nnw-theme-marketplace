@@ -31,7 +31,7 @@ serves only static output.
 | `assets/` | Hugo-managed CSS and JavaScript |
 | `static/` | Files copied directly to the published site, including feed and browser icons |
 | `content/` | Standalone documentation and install-route content |
-| `content/themes/_content.gotmpl` | Content adapter that adds a page per catalog theme at `themes/<slug>/`; `layouts/partials/theme-slug.html` picks the slug from the name, falling back to the theme identifier for shared or empty names |
+| `content/themes/_content.gotmpl` | Content adapter that adds a page per catalog theme at `themes/<slug>/`; `layouts/partials/theme-slug.html` picks the slug from the name, falling back to the theme identifier when the slug is empty or another theme's name gives the same one |
 | `tests/` | Python archive-validation and trend-calculation tests, plus Hugo render tests for the feed, Trending section, footer, and theme pages |
 | `.github/workflows/pages.yml` | CI, scheduled catalog refresh, and Pages deployment |
 
@@ -59,11 +59,16 @@ reviewed policy.
 
 Both paths use the same archive validator. The validator limits compressed and
 expanded sizes, rejects path traversal and symbolic links, requires exact
-case-sensitive filenames, and validates required plist values and types.
+case-sensitive filenames, and validates required plist values and types, plus
+the type of `grayscaleIcon` when it's there.
 
-A package over 10,000,000 bytes is valid but not listed, because NetNewsWire
-7.1.4 and later refuse to download it. Its release still counts toward the
+A valid package is still left out when NetNewsWire can't install it from a link:
+it's over 10,000,000 bytes, which 7.1.4 and later refuse to download, or it
+doesn't have exactly one `.nnwtheme` folder. Its release still counts toward the
 theme's lifetime downloads.
+
+When two themes share a `ThemeIdentifier`, the first one indexed is listed and the
+other is recorded as a diagnostic.
 
 ## Presentation data
 
